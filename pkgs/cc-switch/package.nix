@@ -80,11 +80,14 @@ stdenv.mkDerivation {
         mkdir -p $out
         cp -r usr/bin usr/share $out/
 
-        # Upstream ships the entry as "CC Switch.desktop" — a space in the
-        # desktop file id — and its Exec line has no %u, so xdg-open launches
-        # the app without the ccswitch:// URL and the deep link is dropped.
-        mv "$out/share/applications/CC Switch.desktop" \
-          $out/share/applications/cc-switch.desktop
+        # Older releases shipped "CC Switch.desktop" (a space in the desktop
+        # file id); >= 4.0.47 installs cc-switch.desktop directly. Its Exec
+        # line still omits %u, so xdg-open launches the app without the
+        # ccswitch:// URL and the deep link is dropped unless we patch it.
+        if [ -f "$out/share/applications/CC Switch.desktop" ]; then
+          mv "$out/share/applications/CC Switch.desktop" \
+            $out/share/applications/cc-switch.desktop
+        fi
         substituteInPlace $out/share/applications/cc-switch.desktop \
           --replace-fail 'Exec=cc-switch' "Exec=$out/bin/cc-switch %u" \
           --replace-fail 'Categories=' 'Categories=Development;Utility;'
