@@ -90,6 +90,7 @@
                     runtimeInputs = with pkgs; [
                       bash
                       coreutils
+                      curl
                       git
                       gnused
                       jq

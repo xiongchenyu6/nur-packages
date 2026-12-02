@@ -273,28 +273,23 @@ src.prefix = "v"
 fetch.url = "https://github.com/SigNoz/signoz/releases/download/v$ver/signoz-community_darwin_arm64.tar.gz"
 
 # SigNoz OpenTelemetry Collector (also includes ClickHouse schema migrator subcommands).
+# Upstream occasionally publishes GitHub Releases whose goreleaser job timed out
+# before uploading tarballs (e.g. v0.144.17, v0.144.19, v0.166.0), so query the
+# latest stable release that actually has the platform tarball attached.
 [signoz-otel-collector-linux-x86_64]
-src.github_tag = "SigNoz/signoz-otel-collector"
-src.include_regex = "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
-src.prefix = "v"
+src.cmd = "bash ./scripts/latest-github-release-with-asset.sh SigNoz/signoz-otel-collector signoz-otel-collector_linux_amd64.tar.gz"
 fetch.url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v$ver/signoz-otel-collector_linux_amd64.tar.gz"
 
 [signoz-otel-collector-linux-arm64]
-src.github_tag = "SigNoz/signoz-otel-collector"
-src.include_regex = "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
-src.prefix = "v"
+src.cmd = "bash ./scripts/latest-github-release-with-asset.sh SigNoz/signoz-otel-collector signoz-otel-collector_linux_arm64.tar.gz"
 fetch.url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v$ver/signoz-otel-collector_linux_arm64.tar.gz"
 
 [signoz-otel-collector-darwin-x86_64]
-src.github_tag = "SigNoz/signoz-otel-collector"
-src.include_regex = "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
-src.prefix = "v"
+src.cmd = "bash ./scripts/latest-github-release-with-asset.sh SigNoz/signoz-otel-collector signoz-otel-collector_darwin_amd64.tar.gz"
 fetch.url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v$ver/signoz-otel-collector_darwin_amd64.tar.gz"
 
 [signoz-otel-collector-darwin-arm64]
-src.github_tag = "SigNoz/signoz-otel-collector"
-src.include_regex = "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
-src.prefix = "v"
+src.cmd = "bash ./scripts/latest-github-release-with-asset.sh SigNoz/signoz-otel-collector signoz-otel-collector_darwin_arm64.tar.gz"
 fetch.url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v$ver/signoz-otel-collector_darwin_arm64.tar.gz"
 
 # SigNoz ClickHouse executable UDF for histogram quantile queries.
