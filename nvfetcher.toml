@@ -120,6 +120,29 @@ src.github = "farion1231/cc-switch"
 src.prefix = "v"
 fetch.url = "https://github.com/farion1231/cc-switch/releases/download/v$ver/CC-Switch-v$ver-macOS.tar.gz"
 
+# DSH Tauri (deepseek-harness-desktop) —— DeepSeek Harness 的桌面客户端。
+# 用普通安装包而不是 _Bundle_ 离线包:离线包只是多塞了一份 dsh 内核,
+# 首次启动时 app 自己会下到用户目录,没必要放进 store 里翻倍体积。
+[deepseek-harness-desktop-linux-x86_64]
+src.github = "dsh-tauri/deepseek-harness-desktop"
+src.prefix = "v"
+fetch.url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v$ver/Deepseek.Harness.Desktop_$ver_amd64.deb"
+
+[deepseek-harness-desktop-linux-arm64]
+src.github = "dsh-tauri/deepseek-harness-desktop"
+src.prefix = "v"
+fetch.url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v$ver/Deepseek.Harness.Desktop_$ver_arm64.deb"
+
+[deepseek-harness-desktop-darwin-arm64]
+src.github = "dsh-tauri/deepseek-harness-desktop"
+src.prefix = "v"
+fetch.url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v$ver/Deepseek.Harness.Desktop_$ver_aarch64.dmg"
+
+[deepseek-harness-desktop-darwin-x86_64]
+src.github = "dsh-tauri/deepseek-harness-desktop"
+src.prefix = "v"
+fetch.url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v$ver/Deepseek.Harness.Desktop_$ver_x64.dmg"
+
 # Happier CLI —— 手机/Web 接管本地 AI 编码会话的客户端。
 # 上游按组件分别打 tag(cli-* / server-* / ui-web-*),所以要用 include_regex
 # 只跟 cli-*,否则会跟到 ui-web 的版本号上去。

@@ -256,6 +256,66 @@
         },
         "version": "v0.30.2"
     },
+    "deepseek-harness-desktop-darwin-arm64": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "deepseek-harness-desktop-darwin-arm64",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-KanIm1gxFTNX9VQxI17Tt41o03HSagRZG+7o/gYRG4Q=",
+            "type": "url",
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_aarch64.dmg"
+        },
+        "version": "0.35.0"
+    },
+    "deepseek-harness-desktop-darwin-x86_64": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "deepseek-harness-desktop-darwin-x86_64",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8U3mPbgQgyPls8w787oRxQrTZMOB3LKVpzEtBzB6w9o=",
+            "type": "url",
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_x64.dmg"
+        },
+        "version": "0.35.0"
+    },
+    "deepseek-harness-desktop-linux-arm64": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "deepseek-harness-desktop-linux-arm64",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-eFlrTtxz9SKgqxN38peRVkq7sTHU9pw7Idogkrm6E9E=",
+            "type": "url",
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_arm64.deb"
+        },
+        "version": "0.35.0"
+    },
+    "deepseek-harness-desktop-linux-x86_64": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "deepseek-harness-desktop-linux-x86_64",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-8SMgEK3S+r53lieQplX700GG+418Lpq2/J5cJ09jjAs=",
+            "type": "url",
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_amd64.deb"
+        },
+        "version": "0.35.0"
+    },
     "feishu-lark-linux-arm64": {
         "cargoLock": null,
         "date": null,

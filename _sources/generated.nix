@@ -146,6 +146,38 @@
       sha256 = "sha256-coyu5vWeIWRSGEZ21tUOJbUTY4E+9PN4fUk/2hAD2ag=";
     };
   };
+  deepseek-harness-desktop-darwin-arm64 = {
+    pname = "deepseek-harness-desktop-darwin-arm64";
+    version = "0.35.0";
+    src = fetchurl {
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_aarch64.dmg";
+      sha256 = "sha256-KanIm1gxFTNX9VQxI17Tt41o03HSagRZG+7o/gYRG4Q=";
+    };
+  };
+  deepseek-harness-desktop-darwin-x86_64 = {
+    pname = "deepseek-harness-desktop-darwin-x86_64";
+    version = "0.35.0";
+    src = fetchurl {
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_x64.dmg";
+      sha256 = "sha256-8U3mPbgQgyPls8w787oRxQrTZMOB3LKVpzEtBzB6w9o=";
+    };
+  };
+  deepseek-harness-desktop-linux-arm64 = {
+    pname = "deepseek-harness-desktop-linux-arm64";
+    version = "0.35.0";
+    src = fetchurl {
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_arm64.deb";
+      sha256 = "sha256-eFlrTtxz9SKgqxN38peRVkq7sTHU9pw7Idogkrm6E9E=";
+    };
+  };
+  deepseek-harness-desktop-linux-x86_64 = {
+    pname = "deepseek-harness-desktop-linux-x86_64";
+    version = "0.35.0";
+    src = fetchurl {
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_amd64.deb";
+      sha256 = "sha256-8SMgEK3S+r53lieQplX700GG+418Lpq2/J5cJ09jjAs=";
+    };
+  };
   feishu-lark-linux-arm64 = {
     pname = "feishu-lark-linux-arm64";
     version = "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/25ef09d6/Lark-linux_arm64-8.0.18.deb";
