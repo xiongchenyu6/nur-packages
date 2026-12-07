@@ -18,7 +18,7 @@ in
 php85.buildComposerProject2 (
   sources.hashtopolis-server
   // {
-    vendorHash = "sha256-8k3Ko3ITcGnF7GZG1hw+Cih1AULmxqKmBk3ZZbu4eKU=";
+    vendorHash = "sha256-w6Yryqh0T3FEF0Wtrl7kaeUq2qDcuGdIDUTzWsCqONw=";
     composerNoDev = true;
     nativeBuildInputs = [ makeWrapper ];
 

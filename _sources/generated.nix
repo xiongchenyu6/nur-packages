@@ -8,13 +8,13 @@
 {
   agents-server = {
     pname = "agents-server";
-    version = "v1.0.11";
+    version = "v1.0.14";
     src = fetchFromGitHub {
       owner = "ZhengyiLuo";
       repo = "AgentsServer";
-      rev = "v1.0.11";
+      rev = "v1.0.14";
       fetchSubmodules = false;
-      sha256 = "sha256-4Y3kdaQv/wVbjFrgFOtSJ2eN9My8cUgIpvtljU9bYxo=";
+      sha256 = "sha256-8XvdEBAEUMQlO2AO4SGeie0DmYjbito3p3OKaketLg8=";
     };
   };
   camber-darwin-arm64 = {
@@ -43,26 +43,26 @@
   };
   casdoor-darwin-arm64 = {
     pname = "casdoor-darwin-arm64";
-    version = "4.33.0";
+    version = "4.34.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.33.0/casdoor_Darwin_arm64.tar.gz";
-      sha256 = "sha256-ppyA7ol3yyVnYc67Cfdv4RLJCt/nuv2UK5lCKqkHL6c=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Darwin_arm64.tar.gz";
+      sha256 = "sha256-hmMe0TPBT0tupAHVI3h2wdsR7utbHGDKI7m/YP1ivo0=";
     };
   };
   casdoor-linux-arm64 = {
     pname = "casdoor-linux-arm64";
-    version = "4.33.0";
+    version = "4.34.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.33.0/casdoor_Linux_arm64.tar.gz";
-      sha256 = "sha256-hiVvt9ZCfgqGqg5n8JGpo0GTN95K/7qeJj56wlut8B8=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Linux_arm64.tar.gz";
+      sha256 = "sha256-CDcljSPh9ru61clNhUb1QzHT1RZf0teqSHg8x0r5yLk=";
     };
   };
   casdoor-linux-x86_64 = {
     pname = "casdoor-linux-x86_64";
-    version = "4.33.0";
+    version = "4.34.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.33.0/casdoor_Linux_x86_64.tar.gz";
-      sha256 = "sha256-wwdrtK/YvjvZNBIQWQ8WubJY5rdRo6owBnnjUmD5ito=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Linux_x86_64.tar.gz";
+      sha256 = "sha256-aOL9YR+h1y0V7JFYo4LcbsPsXpoMRoheRZ5oOpyTAjo=";
     };
   };
   casdoor-static = {
@@ -81,34 +81,34 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.47";
+    version = "4.0.50";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.47/CC-Switch-v4.0.47-macOS.tar.gz";
-      sha256 = "sha256-YZhy7jJi6T3KzBMncyDZ9IAgqlCB6S58KduGBaZkl+Y=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-macOS.tar.gz";
+      sha256 = "sha256-JUhb1vtubDXNm4o7ukHpdMRgv0IzGVsylaeC1SP0gX8=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.47";
+    version = "4.0.50";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.47/CC-Switch-v4.0.47-Linux-arm64.deb";
-      sha256 = "sha256-KJgdv8SaUuLxB8V5uPdvRJwjAuZTBwdxVKKbMp1OpBE=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-Linux-arm64.deb";
+      sha256 = "sha256-TFMMGuVOnZWFd9pzbY9PQTHJIJBdABrituZDChNuhoM=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.47";
+    version = "4.0.50";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.47/CC-Switch-v4.0.47-Linux-x86_64.deb";
-      sha256 = "sha256-uTXqmr4D54mmqIjBbbcUN9EmbP6BicDINy5oqfAQ3YU=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-Linux-x86_64.deb";
+      sha256 = "sha256-/8XAv6rLGNGq+71ShuSAlKsxAH2NZcuIFvH8oIiVNoE=";
     };
   };
   ccxt = {
     pname = "ccxt";
-    version = "4.5.95";
+    version = "4.5.96";
     src = fetchurl {
-      url = "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.5.95-py3-none-any.whl";
-      sha256 = "sha256-Ny8GDdsBDAl6USAfYgBu1/H1mniHn/mzaZbShWNKb88=";
+      url = "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.5.96-py3-none-any.whl";
+      sha256 = "sha256-uTwQlSasntdG77yRH6p9eAz667aK3TMaOmJn7cLBs48=";
     };
   };
   codex-acp-darwin-arm64 = {
@@ -148,34 +148,34 @@
   };
   deepseek-harness-desktop-darwin-arm64 = {
     pname = "deepseek-harness-desktop-darwin-arm64";
-    version = "0.35.0";
+    version = "0.35.2";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_aarch64.dmg";
-      sha256 = "sha256-KanIm1gxFTNX9VQxI17Tt41o03HSagRZG+7o/gYRG4Q=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_aarch64.dmg";
+      sha256 = "sha256-wFUsGyOWxJbJRMzD3W/wzg3paID14loIyk2K4h+Qd80=";
     };
   };
   deepseek-harness-desktop-darwin-x86_64 = {
     pname = "deepseek-harness-desktop-darwin-x86_64";
-    version = "0.35.0";
+    version = "0.35.2";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_x64.dmg";
-      sha256 = "sha256-8U3mPbgQgyPls8w787oRxQrTZMOB3LKVpzEtBzB6w9o=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_x64.dmg";
+      sha256 = "sha256-pjpKl6X/n76tjN9dDP+O6p1dkAqyDb+HvimpNmX2Rro=";
     };
   };
   deepseek-harness-desktop-linux-arm64 = {
     pname = "deepseek-harness-desktop-linux-arm64";
-    version = "0.35.0";
+    version = "0.35.2";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_arm64.deb";
-      sha256 = "sha256-eFlrTtxz9SKgqxN38peRVkq7sTHU9pw7Idogkrm6E9E=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_arm64.deb";
+      sha256 = "sha256-Z31/pwEuVbYaDtwujfKkZ+uB5EtM7uCUADGfy50yA+0=";
     };
   };
   deepseek-harness-desktop-linux-x86_64 = {
     pname = "deepseek-harness-desktop-linux-x86_64";
-    version = "0.35.0";
+    version = "0.35.2";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.0/Deepseek.Harness.Desktop_0.35.0_amd64.deb";
-      sha256 = "sha256-8SMgEK3S+r53lieQplX700GG+418Lpq2/J5cJ09jjAs=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_amd64.deb";
+      sha256 = "sha256-6PTyzhTUmE5jow85yDFvz3w9W8khnwuQ9Om1Joq/s4w=";
     };
   };
   feishu-lark-linux-arm64 = {
@@ -196,10 +196,10 @@
   };
   google-colab-cli = {
     pname = "google-colab-cli";
-    version = "0.8.0";
+    version = "0.8.1";
     src = fetchurl {
-      url = "https://files.pythonhosted.org/packages/py3/g/google-colab-cli/google_colab_cli-0.8.0-py3-none-any.whl";
-      sha256 = "sha256-XmI9CzTm76hOqBVx0M7GAJngauvn6jRexi9T6BDaLsE=";
+      url = "https://files.pythonhosted.org/packages/py3/g/google-colab-cli/google_colab_cli-0.8.1-py3-none-any.whl";
+      sha256 = "sha256-6ny4pqLsM6wCOU3HvorNEcofMUROH6UpgT6CmKHQsp4=";
     };
   };
   gotron-sdk = {
@@ -215,48 +215,48 @@
   };
   happier-cli-darwin-arm64 = {
     pname = "happier-cli-darwin-arm64";
-    version = "0.2.26";
+    version = "0.2.27";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.26/happier-v0.2.26-darwin-arm64.tar.gz";
-      sha256 = "sha256-foNq8W3VsMzyRb675/s7q6WJ5171XAkce+P8fhRK7BA=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-darwin-arm64.tar.gz";
+      sha256 = "sha256-j9GhCaKssUb2F6PDp0vbFOoZS6iQ8byld08tZ2KGClI=";
     };
   };
   happier-cli-linux-arm64 = {
     pname = "happier-cli-linux-arm64";
-    version = "0.2.26";
+    version = "0.2.27";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.26/happier-v0.2.26-linux-arm64.tar.gz";
-      sha256 = "sha256-0zC6wQQYdRXKp6koJhdeMiUjTXKTbZm9E2Jh4GROk0U=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-linux-arm64.tar.gz";
+      sha256 = "sha256-4LoAeBcli9sOCsj/VbxMQlp69CVun0WrqiKqgm60JL0=";
     };
   };
   happier-cli-linux-x86_64 = {
     pname = "happier-cli-linux-x86_64";
-    version = "0.2.26";
+    version = "0.2.27";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.26/happier-v0.2.26-linux-x64.tar.gz";
-      sha256 = "sha256-2pYs6lOsbGCzV/ziWGh7xLWKU7VMuUEHO4R8Eh4y2dQ=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-linux-x64.tar.gz";
+      sha256 = "sha256-nuTJ10Spf3EQKaVZol7YEjsbWq4h3AzCvu0wiYcL94w=";
     };
   };
   hashtopolis-agent = {
     pname = "hashtopolis-agent";
-    version = "v0.8.0";
+    version = "v0.8.1";
     src = fetchFromGitHub {
       owner = "hashtopolis";
       repo = "agent-python";
-      rev = "v0.8.0";
+      rev = "v0.8.1";
       fetchSubmodules = false;
-      sha256 = "sha256-zufoaRGwiIMX7iDnKsz52UYYfFD/17BJbkZqug320CQ=";
+      sha256 = "sha256-oWgOwgBjwDqAe8nFGJaQdoj5S5WvdZPtKHeicTjQ+fc=";
     };
   };
   hashtopolis-server = {
     pname = "hashtopolis-server";
-    version = "v1.1.1";
+    version = "v1.2.0";
     src = fetchFromGitHub {
       owner = "hashtopolis";
       repo = "server";
-      rev = "v1.1.1";
+      rev = "v1.2.0";
       fetchSubmodules = false;
-      sha256 = "sha256-THvnlnFI5Ev1ZpFt1Qc05RHVMLXR3CXcTMiOH9mujic=";
+      sha256 = "sha256-AIPUPPzIT50HtDbH6wWO4VvOq6dH/R9gS3xobH+Ycv4=";
     };
   };
   index-advisor = {
@@ -582,77 +582,77 @@
   };
   signoz-otel-collector-darwin-arm64 = {
     pname = "signoz-otel-collector-darwin-arm64";
-    version = "0.144.18";
+    version = "0.166.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.144.18/signoz-otel-collector_darwin_arm64.tar.gz";
-      sha256 = "sha256-WmU3fvYD2QnqOqlmZL6fJondVz59NZoeCLY+yUV8JEw=";
+      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.166.0/signoz-otel-collector_darwin_arm64.tar.gz";
+      sha256 = "sha256-6TJLG8XzJvMM1zmETTEfCom/0G1vwDrH2owkdSzQ90c=";
     };
   };
   signoz-otel-collector-darwin-x86_64 = {
     pname = "signoz-otel-collector-darwin-x86_64";
-    version = "0.144.18";
+    version = "0.166.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.144.18/signoz-otel-collector_darwin_amd64.tar.gz";
-      sha256 = "sha256-f5pSBYWvJHRCR5MhnCklr+6Nwctjav3+eWI8oJM18QU=";
+      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.166.0/signoz-otel-collector_darwin_amd64.tar.gz";
+      sha256 = "sha256-4IduzJV0f3ouhrmpv1zZpNS0+nXE22U3LDWD3HRqCU0=";
     };
   };
   signoz-otel-collector-linux-arm64 = {
     pname = "signoz-otel-collector-linux-arm64";
-    version = "0.144.18";
+    version = "0.166.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.144.18/signoz-otel-collector_linux_arm64.tar.gz";
-      sha256 = "sha256-f3b+66M8yIV9SoJIdAk2rygxjpCYYmx8E1RmT35dCY4=";
+      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.166.0/signoz-otel-collector_linux_arm64.tar.gz";
+      sha256 = "sha256-XWxxAHcglPRqyoxUqr96sq57WmI/sFS52OFUSkQyCfY=";
     };
   };
   signoz-otel-collector-linux-x86_64 = {
     pname = "signoz-otel-collector-linux-x86_64";
-    version = "0.144.18";
+    version = "0.166.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.144.18/signoz-otel-collector_linux_amd64.tar.gz";
-      sha256 = "sha256-3joD1r2HrEffYxfpmsG5bNnB8+rtwYaG5LmDpmcPbFs=";
+      url = "https://github.com/SigNoz/signoz-otel-collector/releases/download/v0.166.0/signoz-otel-collector_linux_amd64.tar.gz";
+      sha256 = "sha256-wdXojaYiDkmkF/b7amrFNEitJubJiiDuxtWJ+MSXOnI=";
     };
   };
   sui = {
     pname = "sui";
-    version = "testnet-v1.85.2";
+    version = "testnet-v1.85.3";
     src = fetchurl {
-      url = "https://github.com/MystenLabs/sui/releases/download/testnet-v1.85.2/sui-testnet-v1.85.2-ubuntu-x86_64.tgz";
-      sha256 = "sha256-Z0zWxFsCUkK+E9cNyX4Tkk8awWHqHlvgSNKPAplMBG8=";
+      url = "https://github.com/MystenLabs/sui/releases/download/testnet-v1.85.3/sui-testnet-v1.85.3-ubuntu-x86_64.tgz";
+      sha256 = "sha256-DsxtT6XlrEUBnETsCRZtkdRR70UCTtXSpgKQp1TDZ4I=";
     };
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.182.1";
+    version = "v2.186.5";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.182.1";
+      rev = "v2.186.5";
       fetchSubmodules = false;
-      sha256 = "sha256-fPSH3ziO+mXbTSAL6P9poDhOhs+Hgygi0CMV6RlWvP4=";
+      sha256 = "sha256-DKHuyRtWPW2nc232BPfN6UA9JgCKlcvWDkEqIMbpeHc=";
     };
   };
   unity-cli-darwin-arm64 = {
     pname = "unity-cli-darwin-arm64";
-    version = "1.1.0";
+    version = "1.3.0";
     src = fetchurl {
-      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.1.0/unity-darwin-arm64";
-      sha256 = "sha256-8pIlX5lDR2TWG4z2G3LzvmDgODk0tMNfgtnaqnKqagU=";
+      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-darwin-arm64";
+      sha256 = "sha256-R4xKSszXckZXuZErhET4WULBYOHEEIywsAw17Dsepqw=";
     };
   };
   unity-cli-linux-arm64 = {
     pname = "unity-cli-linux-arm64";
-    version = "1.1.0";
+    version = "1.3.0";
     src = fetchurl {
-      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.1.0/unity-linux-arm64";
-      sha256 = "sha256-+YGVTofAjO8y31CErK6gzIjHFNsuI4q5pC8LRuqHKlE=";
+      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-linux-arm64";
+      sha256 = "sha256-xfI/lXEh7U9KOyS+mNyRxfKRzlp+tbZNEgETGIenCck=";
     };
   };
   unity-cli-linux-x64 = {
     pname = "unity-cli-linux-x64";
-    version = "1.1.0";
+    version = "1.3.0";
     src = fetchurl {
-      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.1.0/unity-linux-x64";
-      sha256 = "sha256-eAx4Xtp0ee7S7bjRUcSQvzO1QOuwiXKWXo1IJju2irA=";
+      url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-linux-x64";
+      sha256 = "sha256-ay4vr2OwaNC0Yxa/apjIH7FAK3s1h/Vd1dcOJfPDj9A=";
     };
   };
 }
