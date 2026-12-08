@@ -614,21 +614,21 @@
   };
   sui = {
     pname = "sui";
-    version = "testnet-v1.85.3";
+    version = "mainnet-v1.85.3";
     src = fetchurl {
-      url = "https://github.com/MystenLabs/sui/releases/download/testnet-v1.85.3/sui-testnet-v1.85.3-ubuntu-x86_64.tgz";
-      sha256 = "sha256-DsxtT6XlrEUBnETsCRZtkdRR70UCTtXSpgKQp1TDZ4I=";
+      url = "https://github.com/MystenLabs/sui/releases/download/mainnet-v1.85.3/sui-mainnet-v1.85.3-ubuntu-x86_64.tgz";
+      sha256 = "sha256-/R1xf2Qs+PXxsZpUk9F1RswNLvyRGv+FhLH1zhNThY0=";
     };
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.186.5";
+    version = "v2.188.0";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.186.5";
+      rev = "v2.188.0";
       fetchSubmodules = false;
-      sha256 = "sha256-DKHuyRtWPW2nc232BPfN6UA9JgCKlcvWDkEqIMbpeHc=";
+      sha256 = "sha256-LiL4Xsqc9vRNhp1/bwzBA0xJNa3PMKO0A8gpevjZWSw=";
     };
   };
   unity-cli-darwin-arm64 = {

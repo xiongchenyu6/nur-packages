@@ -1128,11 +1128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-DsxtT6XlrEUBnETsCRZtkdRR70UCTtXSpgKQp1TDZ4I=",
+            "sha256": "sha256-/R1xf2Qs+PXxsZpUk9F1RswNLvyRGv+FhLH1zhNThY0=",
             "type": "url",
-            "url": "https://github.com/MystenLabs/sui/releases/download/testnet-v1.85.3/sui-testnet-v1.85.3-ubuntu-x86_64.tgz"
+            "url": "https://github.com/MystenLabs/sui/releases/download/mainnet-v1.85.3/sui-mainnet-v1.85.3-ubuntu-x86_64.tgz"
         },
-        "version": "testnet-v1.85.3"
+        "version": "mainnet-v1.85.3"
     },
     "supabase-realtime": {
         "cargoLock": null,
@@ -1148,12 +1148,12 @@
             "name": null,
             "owner": "supabase",
             "repo": "realtime",
-            "rev": "v2.186.5",
-            "sha256": "sha256-DKHuyRtWPW2nc232BPfN6UA9JgCKlcvWDkEqIMbpeHc=",
+            "rev": "v2.188.0",
+            "sha256": "sha256-LiL4Xsqc9vRNhp1/bwzBA0xJNa3PMKO0A8gpevjZWSw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.186.5"
+        "version": "v2.188.0"
     },
     "unity-cli-darwin-arm64": {
         "cargoLock": null,
