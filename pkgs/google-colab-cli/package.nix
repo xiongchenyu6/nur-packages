@@ -14,6 +14,7 @@ let
     format = "wheel";
 
     dependencies = with py; [
+      ipython
       pyarrow
       typing-extensions
     ];
