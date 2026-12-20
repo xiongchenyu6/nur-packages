@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-rWmj/nT83k9Li9hQxiFXm0INtvCUYnRlKD9G0EoOuzo=",
+            "sha256": "sha256-EsxWB+rT1eF7QWrUm40ElkX7c7paaGhY3mxb3gpHGXQ=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.45/cambercli_1.0.45_Darwin_arm64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.48/cambercli_1.0.48_Darwin_arm64.tar.gz"
         },
-        "version": "1.0.45"
+        "version": "1.0.48"
     },
     "camber-linux-arm64": {
         "cargoLock": null,
@@ -44,11 +44,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-WSC/m6AfZdtmJt3mxJgX09aha0pCVWIeBKddXPyFefg=",
+            "sha256": "sha256-Z+tVVpYkHrXO/qJIESdq0EF8HCMvhMEVH2F8/+lZCk8=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.45/cambercli_1.0.45_Linux_arm64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.48/cambercli_1.0.48_Linux_arm64.tar.gz"
         },
-        "version": "1.0.45"
+        "version": "1.0.48"
     },
     "camber-linux-x86_64": {
         "cargoLock": null,
@@ -59,11 +59,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ZZPFJsaz5lmz4mRK/ZErzuI/+HoPcbeuf+6nyVVT+a0=",
+            "sha256": "sha256-DnRbLyfKtVmOfw9yzPYOrWirBDm1QWZR4t0bqzld3PI=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.45/cambercli_1.0.45_Linux_x86_64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.48/cambercli_1.0.48_Linux_x86_64.tar.gz"
         },
-        "version": "1.0.45"
+        "version": "1.0.48"
     },
     "casdoor-darwin-arm64": {
         "cargoLock": null,
@@ -74,11 +74,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-hmMe0TPBT0tupAHVI3h2wdsR7utbHGDKI7m/YP1ivo0=",
+            "sha256": "sha256-iSk3Hgzfeb90IbX/mN94LlBh52B0zLf2+rslVk2fuY0=",
             "type": "url",
-            "url": "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Darwin_arm64.tar.gz"
+            "url": "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Darwin_arm64.tar.gz"
         },
-        "version": "4.34.0"
+        "version": "4.38.0"
     },
     "casdoor-linux-arm64": {
         "cargoLock": null,
@@ -89,11 +89,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-CDcljSPh9ru61clNhUb1QzHT1RZf0teqSHg8x0r5yLk=",
+            "sha256": "sha256-nBUIXf32dHQrwPwsRuFRUY35EttaTsBrsLSHDSAcK6I=",
             "type": "url",
-            "url": "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Linux_arm64.tar.gz"
+            "url": "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Linux_arm64.tar.gz"
         },
-        "version": "4.34.0"
+        "version": "4.38.0"
     },
     "casdoor-linux-x86_64": {
         "cargoLock": null,
@@ -104,11 +104,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-aOL9YR+h1y0V7JFYo4LcbsPsXpoMRoheRZ5oOpyTAjo=",
+            "sha256": "sha256-U3OJeFTBMI4oaV+Ah+i0zw6pMcuzGTyAGSrAtskx37I=",
             "type": "url",
-            "url": "https://github.com/casdoor/casdoor/releases/download/v4.34.0/casdoor_Linux_x86_64.tar.gz"
+            "url": "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Linux_x86_64.tar.gz"
         },
-        "version": "4.34.0"
+        "version": "4.38.0"
     },
     "casdoor-static": {
         "cargoLock": null,
@@ -139,11 +139,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-JUhb1vtubDXNm4o7ukHpdMRgv0IzGVsylaeC1SP0gX8=",
+            "sha256": "sha256-l6mexqXhnYn88lYZIgk8GAnW5poEx5fmTfvW//Xag38=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-macOS.tar.gz"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.tar.gz"
         },
-        "version": "4.0.50"
+        "version": "4.0.59"
     },
     "cc-switch-linux-arm64": {
         "cargoLock": null,
@@ -154,11 +154,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TFMMGuVOnZWFd9pzbY9PQTHJIJBdABrituZDChNuhoM=",
+            "sha256": "sha256-rSIuM7XUWwhM8p3O5fQHyKac7/e/4sBfBLf9CX529Ag=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-Linux-arm64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-arm64.deb"
         },
-        "version": "4.0.50"
+        "version": "4.0.59"
     },
     "cc-switch-linux-x86_64": {
         "cargoLock": null,
@@ -169,11 +169,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-/8XAv6rLGNGq+71ShuSAlKsxAH2NZcuIFvH8oIiVNoE=",
+            "sha256": "sha256-uRsrJ69hIYDlbfsiigfAw412dGT5EOWX3QjgtiC+kWc=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.50/CC-Switch-v4.0.50-Linux-x86_64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-x86_64.deb"
         },
-        "version": "4.0.50"
+        "version": "4.0.59"
     },
     "ccxt": {
         "cargoLock": null,
@@ -184,11 +184,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-uTwQlSasntdG77yRH6p9eAz667aK3TMaOmJn7cLBs48=",
+            "sha256": "sha256-zCvUjRPOILw67RBkBF+Gb5H4m42Y4o5RecB+UsIGJeE=",
             "type": "url",
-            "url": "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.5.96-py3-none-any.whl"
+            "url": "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.5.98-py3-none-any.whl"
         },
-        "version": "4.5.96"
+        "version": "4.5.98"
     },
     "codex-acp-darwin-arm64": {
         "cargoLock": null,
@@ -265,11 +265,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-wFUsGyOWxJbJRMzD3W/wzg3paID14loIyk2K4h+Qd80=",
+            "sha256": "sha256-16zmJa/q2XOtjAdpFhiGwO745rtLqI0D9rhpTAuFXgM=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_aarch64.dmg"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_aarch64.dmg"
         },
-        "version": "0.35.2"
+        "version": "0.38.1"
     },
     "deepseek-harness-desktop-darwin-x86_64": {
         "cargoLock": null,
@@ -280,11 +280,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-pjpKl6X/n76tjN9dDP+O6p1dkAqyDb+HvimpNmX2Rro=",
+            "sha256": "sha256-TsXTdn1ilFoBj7Cm7Bpxq+HU0PNPGSN7ENJJSfrq1rU=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_x64.dmg"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_x64.dmg"
         },
-        "version": "0.35.2"
+        "version": "0.38.1"
     },
     "deepseek-harness-desktop-linux-arm64": {
         "cargoLock": null,
@@ -295,11 +295,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Z31/pwEuVbYaDtwujfKkZ+uB5EtM7uCUADGfy50yA+0=",
+            "sha256": "sha256-9LEwWRRSmc1LTeL1T9ankm41JK0LXZbRRUwoH0I5ppQ=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_arm64.deb"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_arm64.deb"
         },
-        "version": "0.35.2"
+        "version": "0.38.1"
     },
     "deepseek-harness-desktop-linux-x86_64": {
         "cargoLock": null,
@@ -310,11 +310,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-6PTyzhTUmE5jow85yDFvz3w9W8khnwuQ9Om1Joq/s4w=",
+            "sha256": "sha256-mpNVwst7s44hmXA5i/erUzYCgqQIaowkI6JWTNzo+Ng=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.35.2/Deepseek.Harness.Desktop_0.35.2_amd64.deb"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_amd64.deb"
         },
-        "version": "0.35.2"
+        "version": "0.38.1"
     },
     "feishu-lark-linux-arm64": {
         "cargoLock": null,
@@ -325,11 +325,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-LT3UrFsNMPCg0/Ylf6aiggMDBle98ReqV5iAZbj6buw=",
+            "sha256": "sha256-GwUkTU8KBleEWGH7EIrZwvY7qPOIury65Ila+VaB5PQ=",
             "type": "url",
-            "url": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/25ef09d6/Lark-linux_arm64-8.0.18.deb"
+            "url": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/d8dd10ff/Lark-linux_arm64-8.4.24.deb"
         },
-        "version": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/25ef09d6/Lark-linux_arm64-8.0.18.deb"
+        "version": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/d8dd10ff/Lark-linux_arm64-8.4.24.deb"
     },
     "feishu-lark-linux-x64": {
         "cargoLock": null,
@@ -340,11 +340,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0WFobFrlLWmaFI12QxCGn1XTyoZtV6fiSWOq+oC2ejw=",
+            "sha256": "sha256-KUwt21e7j0Hfs5ALVqJJt7m64ALkUOSiXyOvZucToX0=",
             "type": "url",
-            "url": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/4c647c08/Lark-linux_x64-8.0.18.deb"
+            "url": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/8afab53b/Lark-linux_x64-8.4.24.deb"
         },
-        "version": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/4c647c08/Lark-linux_x64-8.0.18.deb"
+        "version": "https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/8afab53b/Lark-linux_x64-8.4.24.deb"
     },
     "google-colab-cli": {
         "cargoLock": null,
@@ -391,11 +391,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-j9GhCaKssUb2F6PDp0vbFOoZS6iQ8byld08tZ2KGClI=",
+            "sha256": "sha256-tLlkW/zTphgZWFhpkjyrzMmMOTqpu64olO9ke1DT6ZA=",
             "type": "url",
-            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-darwin-arm64.tar.gz"
+            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-darwin-arm64.tar.gz"
         },
-        "version": "0.2.27"
+        "version": "0.2.28"
     },
     "happier-cli-linux-arm64": {
         "cargoLock": null,
@@ -406,11 +406,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-4LoAeBcli9sOCsj/VbxMQlp69CVun0WrqiKqgm60JL0=",
+            "sha256": "sha256-gaj53GTllTjwxHCg9VvjsvBV7gCc5hq+OcKyPZ1qGIM=",
             "type": "url",
-            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-linux-arm64.tar.gz"
+            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-linux-arm64.tar.gz"
         },
-        "version": "0.2.27"
+        "version": "0.2.28"
     },
     "happier-cli-linux-x86_64": {
         "cargoLock": null,
@@ -421,11 +421,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-nuTJ10Spf3EQKaVZol7YEjsbWq4h3AzCvu0wiYcL94w=",
+            "sha256": "sha256-KEYNBAvNd4GIcB3InCC9aHaZ6xNjdB877BWjoNuNXFI=",
             "type": "url",
-            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.27/happier-v0.2.27-linux-x64.tar.gz"
+            "url": "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-linux-x64.tar.gz"
         },
-        "version": "0.2.27"
+        "version": "0.2.28"
     },
     "hashtopolis-agent": {
         "cargoLock": null,
@@ -462,12 +462,12 @@
             "name": null,
             "owner": "hashtopolis",
             "repo": "server",
-            "rev": "v1.2.0",
-            "sha256": "sha256-AIPUPPzIT50HtDbH6wWO4VvOq6dH/R9gS3xobH+Ycv4=",
+            "rev": "v1.2.1",
+            "sha256": "sha256-sqJkOHMCA5ropGTLyR4YT2SyzI6LDW14cjIhNAkLNGc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.2.0"
+        "version": "v1.2.1"
     },
     "index-advisor": {
         "cargoLock": null,
@@ -514,11 +514,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-5tzZiSWOP8lENltlbZFzGRUX4OOTvYeOl85QDls4hSc=",
+            "sha256": "sha256-KlvkZTCmRsOhvniaIPz/8ecsYywbHKXTamTwQ12dKvE=",
             "type": "url",
-            "url": "https://files.pythonhosted.org/packages/py3/j/jupyter-mimetypes/jupyter_mimetypes-0.2.0-py3-none-any.whl"
+            "url": "https://files.pythonhosted.org/packages/py3/j/jupyter-mimetypes/jupyter_mimetypes-0.3.0-py3-none-any.whl"
         },
-        "version": "0.2.0"
+        "version": "0.3.0"
     },
     "larksuite-cli-darwin-arm64": {
         "cargoLock": null,
@@ -529,11 +529,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0Giif2CDNQFqin+xs80fzPuWvakgdaAn4r8cTCMTTjA=",
+            "sha256": "sha256-xZ0H2d5+MXnCkSnC1TNKvGggsq5lbZn2CwplPINeWNg=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-darwin-arm64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-darwin-arm64.tar.gz"
         },
-        "version": "1.0.100"
+        "version": "1.0.101"
     },
     "larksuite-cli-linux-arm64": {
         "cargoLock": null,
@@ -544,11 +544,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Fm6V/67DT4ISP1AxZIAlAymITAnnGm+SMTBH4sXD+l0=",
+            "sha256": "sha256-DUZGMsKrWVxFTeNvQvDYXX4vJtvFJUzYY+/6q8D8uoo=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-linux-arm64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-arm64.tar.gz"
         },
-        "version": "1.0.100"
+        "version": "1.0.101"
     },
     "larksuite-cli-linux-riscv64": {
         "cargoLock": null,
@@ -559,11 +559,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-RKyHwk2rMchAq/DH/nzXrVuItbcrh2xfrIZlJ7DUgCI=",
+            "sha256": "sha256-bXFol13F285snBD53E/xBNyTVQZCQ9Fj1Ra4C8svYZE=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-linux-riscv64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-riscv64.tar.gz"
         },
-        "version": "1.0.100"
+        "version": "1.0.101"
     },
     "larksuite-cli-linux-x86_64": {
         "cargoLock": null,
@@ -574,15 +574,15 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zXNj9zHJ5d0r7NkJg3kiz/6oqtIp1YGoTrE8aqDOaAg=",
+            "sha256": "sha256-Ob37XikL2BBhEXtm2ZTyzfFgojE57nuy4BMBxOMlMzQ=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.100/lark-cli-1.0.100-linux-amd64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-amd64.tar.gz"
         },
-        "version": "1.0.100"
+        "version": "1.0.101"
     },
     "librime-lua": {
         "cargoLock": null,
-        "date": "2026-11-29",
+        "date": "2026-12-14",
         "extract": null,
         "name": "librime-lua",
         "passthru": null,
@@ -592,13 +592,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "40a921789af817afbd8691a2f2a08b63812f1cc0",
-            "sha256": "sha256-pUQQlKGfCMre65FZhiTRg6oO4WeBluaJyXNlGAwHuFY=",
+            "rev": "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f",
+            "sha256": "sha256-zqfD3Ns4w9wmPI3PXbSfR/EN2Ji2yowBKRXsz3gUdGc=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/hchunhui/librime-lua.git"
         },
-        "version": "40a921789af817afbd8691a2f2a08b63812f1cc0"
+        "version": "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f"
     },
     "mathesar": {
         "cargoLock": null,
@@ -617,7 +617,7 @@
     },
     "my2sql": {
         "cargoLock": null,
-        "date": "2026-04-23",
+        "date": "2026-12-15",
         "extract": null,
         "name": "my2sql",
         "passthru": null,
@@ -626,9 +626,9 @@
             "name": null,
             "sha256": "sha256-bKJQVZozAp5XDMMumJzHHUxLuh6sSmhSUyDWAeasuMg=",
             "type": "url",
-            "url": "https://raw.githubusercontent.com/liuhr/my2sql/69b39554cb116d02fba389ff258ca9736dea7437/releases/centOS_release_7.x/my2sql"
+            "url": "https://raw.githubusercontent.com/liuhr/my2sql/4baf45b076b1f1a5393207b8bcbe3a55ea05c4ef/releases/centOS_release_7.x/my2sql"
         },
-        "version": "69b39554cb116d02fba389ff258ca9736dea7437"
+        "version": "4baf45b076b1f1a5393207b8bcbe3a55ea05c4ef"
     },
     "nautilus-ibapi": {
         "cargoLock": null,
@@ -684,11 +684,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-cWOF3zTJ9yvsI+9sUO0V3hb5U/Og61FeFUNoT/2U0oU=",
+            "sha256": "sha256-g/Ib3M6/JXTqabOJbu7BmUM/9ZMOTkm2xrLkVPrV890=",
             "type": "url",
-            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-macos-v1.0.0-rc.52"
+            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-macos-v1.0.0-rc.53"
         },
-        "version": "1.0.0-rc.52"
+        "version": "1.0.0-rc.53"
     },
     "new-api-linux-arm64": {
         "cargoLock": null,
@@ -699,11 +699,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-j3YnlIp8xtSqRx0QIMqBH4XUNcZXVh5Gi5bFrnAqBv0=",
+            "sha256": "sha256-wg5p/AWAnb4I0PMm7V9SgpHnVevEb/3ddcKrTjg/aTA=",
             "type": "url",
-            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-arm64-v1.0.0-rc.52"
+            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-arm64-v1.0.0-rc.53"
         },
-        "version": "1.0.0-rc.52"
+        "version": "1.0.0-rc.53"
     },
     "new-api-linux-x86_64": {
         "cargoLock": null,
@@ -714,11 +714,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-OpMEq4ba4SX+LVVnG2iEZL0f3SnaxK8pUyHz7Gtof54=",
+            "sha256": "sha256-1E9LiSIMn0I2Oqdj3Ahfo4Gw/VmTirBIi+bHp21TTRU=",
             "type": "url",
-            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-v1.0.0-rc.52"
+            "url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53"
         },
-        "version": "1.0.0-rc.52"
+        "version": "1.0.0-rc.53"
     },
     "nvkvm-pv": {
         "cargoLock": null,
@@ -888,11 +888,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-DF6KawT36OLjalf/LxUowsRaj3cg2HjSTGIyjMPykLs=",
+            "sha256": "sha256-it3a6N6KmjHUL21K7q12rwAbBGNb3dl39j9vEVc+Zt0=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz/releases/download/v0.153.0/signoz-community_darwin_arm64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_darwin_arm64.tar.gz"
         },
-        "version": "0.153.0"
+        "version": "0.156.0"
     },
     "signoz-darwin-x86_64": {
         "cargoLock": null,
@@ -903,11 +903,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-xe7gu2Bb4h+6MR/rPJ/zPf3eBnetdmF7oJC8yUaAF8Y=",
+            "sha256": "sha256-iNB1/3wLCm+tIHAbrtOn0T8W7fij8JTGX/9ZLfvp6nw=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz/releases/download/v0.153.0/signoz-community_darwin_amd64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_darwin_amd64.tar.gz"
         },
-        "version": "0.153.0"
+        "version": "0.156.0"
     },
     "signoz-histogram-quantile-darwin-arm64": {
         "cargoLock": null,
@@ -978,11 +978,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Jjq+9RK5GlzOis+p/MUqCaux97OVOZnnhiP0gZQYjuc=",
+            "sha256": "sha256-qQjfws4MMtYWDq0O17KUFYadWpMaH/mjpP0XZaQomXU=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz/releases/download/v0.153.0/signoz-community_linux_arm64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_linux_arm64.tar.gz"
         },
-        "version": "0.153.0"
+        "version": "0.156.0"
     },
     "signoz-linux-x86_64": {
         "cargoLock": null,
@@ -993,11 +993,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-D9k1Ujzom972JbluwSkUJgZerHyp+9ZqZLI0+HoAY/Q=",
+            "sha256": "sha256-DOc6MXzbkABh80DXR9hco2nahYZXX1XTS3ZpE3jHPk4=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz/releases/download/v0.153.0/signoz-community_linux_amd64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_linux_amd64.tar.gz"
         },
-        "version": "0.153.0"
+        "version": "0.156.0"
     },
     "signoz-mcp-server-darwin-arm64": {
         "cargoLock": null,
@@ -1008,11 +1008,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Wn2+4EPDBL97lVDS/jh/F12lgn3uXvFmcxAZOOhLp7A=",
+            "sha256": "sha256-3wo393jAl8dV14+JmMRxnBDIVXL7T7Ma1FdzPH3awZc=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.0.1/signoz-mcp-server_darwin_arm64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.2.0/signoz-mcp-server_darwin_arm64.tar.gz"
         },
-        "version": "1.0.1"
+        "version": "1.2.0"
     },
     "signoz-mcp-server-darwin-x86_64": {
         "cargoLock": null,
@@ -1023,11 +1023,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-mxkokGQrj1IaxKGwc/VTQabfbsQWWP/wnGo9KGjETDo=",
+            "sha256": "sha256-DxNbRb6E1iNvg4KFshTspUUcxfUTdyShTK8gOCyvvmQ=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.0.1/signoz-mcp-server_darwin_amd64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.2.0/signoz-mcp-server_darwin_amd64.tar.gz"
         },
-        "version": "1.0.1"
+        "version": "1.2.0"
     },
     "signoz-mcp-server-linux-arm64": {
         "cargoLock": null,
@@ -1038,11 +1038,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-j+fFj9FR7BMtdkuuHsVwYrxusqgYK5TQRUeVY6QW6Uo=",
+            "sha256": "sha256-1Lx742GmVv+vfddoQ23DwYe9unY+FZOUM2Pq6KdTNak=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.0.1/signoz-mcp-server_linux_arm64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.2.0/signoz-mcp-server_linux_arm64.tar.gz"
         },
-        "version": "1.0.1"
+        "version": "1.2.0"
     },
     "signoz-mcp-server-linux-x86_64": {
         "cargoLock": null,
@@ -1053,11 +1053,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-IdhEeDG2gkkt0PBSRuRpFhPTSK6YDkaWvotZx5bTWw4=",
+            "sha256": "sha256-dsBaDK2qQvB3VVLhx1Ci2LMSbznaLkDJTCXWSBVvR6E=",
             "type": "url",
-            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.0.1/signoz-mcp-server_linux_amd64.tar.gz"
+            "url": "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.2.0/signoz-mcp-server_linux_amd64.tar.gz"
         },
-        "version": "1.0.1"
+        "version": "1.2.0"
     },
     "signoz-otel-collector-darwin-arm64": {
         "cargoLock": null,
@@ -1128,11 +1128,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-/R1xf2Qs+PXxsZpUk9F1RswNLvyRGv+FhLH1zhNThY0=",
+            "sha256": "sha256-mmMjM3CeC2FwPgz2Pe92CC6+wrFNvDOu33NBB9QROfA=",
             "type": "url",
-            "url": "https://github.com/MystenLabs/sui/releases/download/mainnet-v1.85.3/sui-mainnet-v1.85.3-ubuntu-x86_64.tgz"
+            "url": "https://github.com/MystenLabs/sui/releases/download/mainnet-v1.86.1/sui-mainnet-v1.86.1-ubuntu-x86_64.tgz"
         },
-        "version": "mainnet-v1.85.3"
+        "version": "mainnet-v1.86.1"
     },
     "supabase-realtime": {
         "cargoLock": null,
@@ -1148,12 +1148,12 @@
             "name": null,
             "owner": "supabase",
             "repo": "realtime",
-            "rev": "v2.188.0",
-            "sha256": "sha256-LiL4Xsqc9vRNhp1/bwzBA0xJNa3PMKO0A8gpevjZWSw=",
+            "rev": "v2.192.3",
+            "sha256": "sha256-0rtZdmeVCSVHcwe4D589rbLUrfqHsRxoEJ2Z4013rr0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.188.0"
+        "version": "v2.192.3"
     },
     "unity-cli-darwin-arm64": {
         "cargoLock": null,
@@ -1164,11 +1164,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-R4xKSszXckZXuZErhET4WULBYOHEEIywsAw17Dsepqw=",
+            "sha256": "sha256-Ag/xBI3RUAJ+Af7JcFIEdNAyif0QtskWEk8MqqW3DoA=",
             "type": "url",
-            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-darwin-arm64"
+            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.4.0/unity-darwin-arm64"
         },
-        "version": "1.3.0"
+        "version": "1.4.0"
     },
     "unity-cli-linux-arm64": {
         "cargoLock": null,
@@ -1179,11 +1179,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-xfI/lXEh7U9KOyS+mNyRxfKRzlp+tbZNEgETGIenCck=",
+            "sha256": "sha256-HH2uMLd82SZQPlfPCD3HavcyDN1SSskFBmCDuiAyFo4=",
             "type": "url",
-            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-linux-arm64"
+            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.4.0/unity-linux-arm64"
         },
-        "version": "1.3.0"
+        "version": "1.4.0"
     },
     "unity-cli-linux-x64": {
         "cargoLock": null,
@@ -1194,10 +1194,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ay4vr2OwaNC0Yxa/apjIH7FAK3s1h/Vd1dcOJfPDj9A=",
+            "sha256": "sha256-GZmvQIPJsibl19VePBHkUy9IeCcVFs4DP9+HbAQkfZE=",
             "type": "url",
-            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.3.0/unity-linux-x64"
+            "url": "https://public-cdn.cloud.unity3d.com/hub/prod/cli/1.4.0/unity-linux-x64"
         },
-        "version": "1.3.0"
+        "version": "1.4.0"
     }
 }
