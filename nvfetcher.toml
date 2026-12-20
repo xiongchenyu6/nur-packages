@@ -51,21 +51,27 @@ fetch.git = "https://github.com/hchunhui/librime-lua.git"
 
 [larksuite-cli-linux-x86_64]
 src.github_tag = "larksuite/cli"
+# 上游会推 -beta.N 这种只有 tag、没有 release 资产的版本,nvfetcher 取最大 tag 后
+# 下载会 404 并让整条更新链失败;只接受正式版 tag。
+src.include_regex = "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
 src.prefix = "v"
 fetch.url = "https://github.com/larksuite/cli/releases/download/v$ver/lark-cli-$ver-linux-amd64.tar.gz"
 
 [larksuite-cli-linux-arm64]
 src.github_tag = "larksuite/cli"
+src.include_regex = "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
 src.prefix = "v"
 fetch.url = "https://github.com/larksuite/cli/releases/download/v$ver/lark-cli-$ver-linux-arm64.tar.gz"
 
 [larksuite-cli-linux-riscv64]
 src.github_tag = "larksuite/cli"
+src.include_regex = "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
 src.prefix = "v"
 fetch.url = "https://github.com/larksuite/cli/releases/download/v$ver/lark-cli-$ver-linux-riscv64.tar.gz"
 
 [larksuite-cli-darwin-arm64]
 src.github_tag = "larksuite/cli"
+src.include_regex = "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
 src.prefix = "v"
 fetch.url = "https://github.com/larksuite/cli/releases/download/v$ver/lark-cli-$ver-darwin-arm64.tar.gz"
 
