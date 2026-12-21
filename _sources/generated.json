@@ -139,11 +139,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-l6mexqXhnYn88lYZIgk8GAnW5poEx5fmTfvW//Xag38=",
+            "sha256": "sha256-L9VjkrnL9Irx4v2TamqD3dULIjbV7RrFL/fU+A0Z6hQ=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-macOS.tar.gz"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.tar.gz"
         },
-        "version": "4.0.59"
+        "version": "4.0.60"
     },
     "cc-switch-linux-arm64": {
         "cargoLock": null,
@@ -154,11 +154,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-rSIuM7XUWwhM8p3O5fQHyKac7/e/4sBfBLf9CX529Ag=",
+            "sha256": "sha256-hAnFB1Tj6zpfy4P2ZVNOXcSNM6o1ddwug888gz30acY=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-arm64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.deb"
         },
-        "version": "4.0.59"
+        "version": "4.0.60"
     },
     "cc-switch-linux-x86_64": {
         "cargoLock": null,
@@ -169,11 +169,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-uRsrJ69hIYDlbfsiigfAw412dGT5EOWX3QjgtiC+kWc=",
+            "sha256": "sha256-0/79argH5VuhvhE209nTVjCfKMobZTtGAEbiOsDRnwI=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.59/CC-Switch-v4.0.59-Linux-x86_64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.deb"
         },
-        "version": "4.0.59"
+        "version": "4.0.60"
     },
     "ccxt": {
         "cargoLock": null,
