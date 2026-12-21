@@ -622,13 +622,13 @@
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.193.1";
+    version = "v2.193.3";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.193.1";
+      rev = "v2.193.3";
       fetchSubmodules = false;
-      sha256 = "sha256-WK8IYIXyYgKxPVCDDd6r6y3/FukXLoi5kb3ICcSjzhI=";
+      sha256 = "sha256-k0vvVCJntgit/X8EGjCxOJYNmWIwV2G5I1sXKVzuqP0=";
     };
   };
   unity-cli-darwin-arm64 = {
