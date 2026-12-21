@@ -1148,12 +1148,12 @@
             "name": null,
             "owner": "supabase",
             "repo": "realtime",
-            "rev": "v2.192.3",
-            "sha256": "sha256-0rtZdmeVCSVHcwe4D589rbLUrfqHsRxoEJ2Z4013rr0=",
+            "rev": "v2.193.1",
+            "sha256": "sha256-WK8IYIXyYgKxPVCDDd6r6y3/FukXLoi5kb3ICcSjzhI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.192.3"
+        "version": "v2.193.1"
     },
     "unity-cli-darwin-arm64": {
         "cargoLock": null,
