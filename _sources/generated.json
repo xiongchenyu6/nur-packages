@@ -265,11 +265,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-16zmJa/q2XOtjAdpFhiGwO745rtLqI0D9rhpTAuFXgM=",
+            "sha256": "sha256-OnJ9jmwO1QnHRbBERiKDmGdPac9mJt7fRO+oJeIfXBM=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_aarch64.dmg"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.1/Deepseek.Harness.Desktop_0.39.1_aarch64.dmg"
         },
-        "version": "0.38.1"
+        "version": "0.39.1"
     },
     "deepseek-harness-desktop-darwin-x86_64": {
         "cargoLock": null,
@@ -280,11 +280,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TsXTdn1ilFoBj7Cm7Bpxq+HU0PNPGSN7ENJJSfrq1rU=",
+            "sha256": "sha256-YA7q5Nv6J9DzIs6HpO/me08NRQtD8zOIlVU8CHtEY+E=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_x64.dmg"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.1/Deepseek.Harness.Desktop_0.39.1_x64.dmg"
         },
-        "version": "0.38.1"
+        "version": "0.39.1"
     },
     "deepseek-harness-desktop-linux-arm64": {
         "cargoLock": null,
@@ -295,11 +295,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-9LEwWRRSmc1LTeL1T9ankm41JK0LXZbRRUwoH0I5ppQ=",
+            "sha256": "sha256-octg82FoJzG+FSRE+Xpq+A6YROPsgswZTc73bcSu9ak=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_arm64.deb"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.1/Deepseek.Harness.Desktop_0.39.1_arm64.deb"
         },
-        "version": "0.38.1"
+        "version": "0.39.1"
     },
     "deepseek-harness-desktop-linux-x86_64": {
         "cargoLock": null,
@@ -310,11 +310,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-mpNVwst7s44hmXA5i/erUzYCgqQIaowkI6JWTNzo+Ng=",
+            "sha256": "sha256-YNqw7bJkukH1BhNqhkTfshsDbsyLo2ZNCyPY4joKFZU=",
             "type": "url",
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_amd64.deb"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.1/Deepseek.Harness.Desktop_0.39.1_amd64.deb"
         },
-        "version": "0.38.1"
+        "version": "0.39.1"
     },
     "feishu-lark-linux-arm64": {
         "cargoLock": null,
@@ -1148,12 +1148,12 @@
             "name": null,
             "owner": "supabase",
             "repo": "realtime",
-            "rev": "v2.194.0",
-            "sha256": "sha256-7MlWD2EG7OKFw6ciCmDVOEuhF42E9aSXuseI35NmEVE=",
+            "rev": "v2.194.3",
+            "sha256": "sha256-VqR+ewVn+oIelP6QaM5oYs7jbqmg40/yNUZTxU24VpY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.194.0"
+        "version": "v2.194.3"
     },
     "unity-cli-darwin-arm64": {
         "cargoLock": null,
