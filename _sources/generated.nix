@@ -486,18 +486,18 @@
   };
   signoz-darwin-arm64 = {
     pname = "signoz-darwin-arm64";
-    version = "0.156.0";
+    version = "0.157.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_darwin_arm64.tar.gz";
-      sha256 = "sha256-it3a6N6KmjHUL21K7q12rwAbBGNb3dl39j9vEVc+Zt0=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.0/signoz-community_darwin_arm64.tar.gz";
+      sha256 = "sha256-Y0SQT/iP6+PlDY8jSVyfIUVP9sZEzkhc3YWhfF0/GLM=";
     };
   };
   signoz-darwin-x86_64 = {
     pname = "signoz-darwin-x86_64";
-    version = "0.156.0";
+    version = "0.157.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_darwin_amd64.tar.gz";
-      sha256 = "sha256-iNB1/3wLCm+tIHAbrtOn0T8W7fij8JTGX/9ZLfvp6nw=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.0/signoz-community_darwin_amd64.tar.gz";
+      sha256 = "sha256-ON+9G4VBEQMWsjazwB1H+PGCAFv8JzPze/bWLSKcWcE=";
     };
   };
   signoz-histogram-quantile-darwin-arm64 = {
@@ -534,18 +534,18 @@
   };
   signoz-linux-arm64 = {
     pname = "signoz-linux-arm64";
-    version = "0.156.0";
+    version = "0.157.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_linux_arm64.tar.gz";
-      sha256 = "sha256-qQjfws4MMtYWDq0O17KUFYadWpMaH/mjpP0XZaQomXU=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.0/signoz-community_linux_arm64.tar.gz";
+      sha256 = "sha256-S+7m6na//OIhyq0nn1NCtujQB221JXJcerYgpDDKh1Y=";
     };
   };
   signoz-linux-x86_64 = {
     pname = "signoz-linux-x86_64";
-    version = "0.156.0";
+    version = "0.157.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.156.0/signoz-community_linux_amd64.tar.gz";
-      sha256 = "sha256-DOc6MXzbkABh80DXR9hco2nahYZXX1XTS3ZpE3jHPk4=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.0/signoz-community_linux_amd64.tar.gz";
+      sha256 = "sha256-ILqBRR82lvaF8/lU490DEF4ZwPw3Qb0hgx2J1RkeHrQ=";
     };
   };
   signoz-mcp-server-darwin-arm64 = {
@@ -622,13 +622,13 @@
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.194.3";
+    version = "v2.194.4";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.194.3";
+      rev = "v2.194.4";
       fetchSubmodules = false;
-      sha256 = "sha256-VqR+ewVn+oIelP6QaM5oYs7jbqmg40/yNUZTxU24VpY=";
+      sha256 = "sha256-i3A5xRM5367i++n8R/svg2R2+a4Tuls/dBZFncAndUk=";
     };
   };
   unity-cli-darwin-arm64 = {
