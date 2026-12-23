@@ -81,26 +81,26 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.60";
+    version = "4.0.61";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-macOS.tar.gz";
-      sha256 = "sha256-L9VjkrnL9Irx4v2TamqD3dULIjbV7RrFL/fU+A0Z6hQ=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.tar.gz";
+      sha256 = "sha256-JO0+RMfzs7jox0BBtHrWh5wswmTrE2S/Mi3PYqn04Tk=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.60";
+    version = "4.0.61";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-arm64.deb";
-      sha256 = "sha256-hAnFB1Tj6zpfy4P2ZVNOXcSNM6o1ddwug888gz30acY=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb";
+      sha256 = "sha256-Urmi2UK5iyDaGayp4UAj5kPbMEBzGTWUMh6HQaNgNaQ=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.60";
+    version = "4.0.61";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.60/CC-Switch-v4.0.60-Linux-x86_64.deb";
-      sha256 = "sha256-0/79argH5VuhvhE209nTVjCfKMobZTtGAEbiOsDRnwI=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb";
+      sha256 = "sha256-30+g1MsMhAYtU6iY95Os1lijT7mFlQw2w2U+0YgQSXg=";
     };
   };
   ccxt = {
