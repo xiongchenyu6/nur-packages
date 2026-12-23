@@ -66,7 +66,7 @@ beam.mixRelease {
   mixFodDeps = beam.fetchMixDeps {
     pname = "mix-deps-realtime";
     inherit src version;
-    hash = "sha256-5aNcLjLrrSbwjSxtkUrd1fLf5gRaHUm4V+OGi0vWLkw=";
+    hash = "sha256-78gwWEb8j+y3wOrG9NMdclvbrKB3PxJCYjoXGPBtN6E=";
   };
 
   preConfigure = ''
