@@ -41,6 +41,11 @@ let
     cp ${./.}/htx_account.py $out/app/htx_account.py
     cp ${./.}/trend_fee_analysis.py $out/app/trend_fee_analysis.py
     cp ${./.}/analyze_trend_fees.py $out/app/analyze_trend_fees.py
+    cp ${./.}/bsm.py $out/app/bsm.py
+    cp ${./.}/venues.py $out/app/venues.py
+    cp ${./.}/arbitrage.py $out/app/arbitrage.py
+    cp ${./.}/wheel_strategy.py $out/app/wheel_strategy.py
+    cp ${./.}/options_collector.py $out/app/options_collector.py
   '';
 
   caBundle = "${pkgs.cacert}/etc/ssl/certs/ca-bundle.crt";
@@ -171,6 +176,12 @@ in
       description = "OnCalendar spec for the market collector (default: every 30 min at :08/:38).";
     };
 
+    optionsInterval = mkOption {
+      type = types.str;
+      default = "*:06/15";
+      description = "OnCalendar spec for the 5-venue options & Dual-Investment collector.";
+    };
+
     semiInterval = mkOption {
       type = types.str;
       default = "*-*-* 22:20:00 UTC";
@@ -237,6 +248,18 @@ in
       wantedBy = [ "timers.target" ];
       timerConfig = {
         OnCalendar = cfg.marketInterval;
+        Persistent = true;
+      };
+    };
+
+    systemd.services.quant-options-collector =
+      mkCollector "quant-options-collector" "options_collector.py"
+        "Quant options & Dual-Investment collector — 5 venues → quant.options_snapshots";
+    systemd.timers.quant-options-collector = {
+      description = "Cross-venue options & Dual-Investment snapshot every 15 minutes";
+      wantedBy = [ "timers.target" ];
+      timerConfig = {
+        OnCalendar = cfg.optionsInterval;
         Persistent = true;
       };
     };

@@ -84,6 +84,16 @@ def _get(path: str, **params) -> list | None:
 COMMODITIES = {"GC", "SI", "CL", "BZ", "HG", "NG", "HO", "RB", "PL", "PA", "KT", "CJ", "CT",
                "ZC", "ZW", "ZS", "ZL", "ZM", "ZO", "ZR", "LE", "GF", "HE", "DC", "KE", "LBR", "YO"}
 
+# Yahoo Finance continuous-futures tickers as fallback when financialdata.net returns empty or
+# hits its daily free-tier cap (note ICE Coffee 'KT' maps to Yahoo 'KC=F', Cocoa 'CJ' -> 'CC=F').
+_YAHOO_COMMODITY_MAP = {
+    "GC": "GC=F", "SI": "SI=F", "CL": "CL=F", "BZ": "BZ=F", "HG": "HG=F", "NG": "NG=F",
+    "HO": "HO=F", "RB": "RB=F", "PL": "PL=F", "PA": "PA=F", "KT": "KC=F", "CJ": "CC=F",
+    "CT": "CT=F", "ZC": "ZC=F", "ZW": "ZW=F", "ZS": "ZS=F", "ZL": "ZL=F", "ZM": "ZM=F",
+    "ZO": "ZO=F", "ZR": "ZR=F", "LE": "LE=F", "GF": "GF=F", "HE": "HE=F", "DC": "DC=F",
+    "KE": "KE=F",
+}
+
 
 def closes_us(symbol: str, min_bars: int = 600, max_pages: int = 10) -> list[tuple[int, float]]:
     """[(unix_ms, close), ...] oldest→newest for a US stock/ETF, today's session excluded
@@ -98,11 +108,16 @@ def closes_us(symbol: str, min_bars: int = 600, max_pages: int = 10) -> list[tup
 
 
 def closes_commodity(symbol: str, min_bars: int = 600, max_pages: int = 10) -> list[tuple[int, float]]:
-    """Daily closes for a continuous commodity future (GC gold, CL crude, ...)."""
+    """Daily closes for a continuous commodity future (GC gold, CL crude, ...).
+    Falls back to Yahoo continuous futures (e.g. KT -> KC=F, ZW -> ZW=F) if findata has no rows."""
     symbol = symbol.upper().strip()
     if symbol not in COMMODITIES:
         return []
-    return _closes(symbol, "commodity-prices", f"CMD_{symbol}_1d.json", min_bars, max_pages)
+    bars = _closes(symbol, "commodity-prices", f"CMD_{symbol}_1d.json", min_bars, max_pages)
+    if bars:
+        return bars
+    yf_sym = _YAHOO_COMMODITY_MAP.get(symbol)
+    return closes_yahoo(yf_sym) if yf_sym else []
 
 
 def _closes(symbol: str, endpoint: str, cache_name: str, min_bars: int, max_pages: int) -> list[tuple[int, float]]:
@@ -244,11 +259,13 @@ _YHDRS = {"User-Agent": "Mozilla/5.0 (quant portfolio engine)"}
 
 def closes_yahoo(symbol: str) -> list[tuple[int, float]]:
     """[(unix_ms, close)] oldest→newest from Yahoo (15y daily) — used for ETFs (SPY/TLT/...)
-    which the findata free tier doesn't serve. Daily disk cache, same shape as closes_us."""
+    and continuous futures (KC=F/ZW=F/...) which the findata free tier doesn't serve.
+    Daily disk cache, same shape as closes_us."""
     symbol = symbol.upper().strip()
-    if not symbol.isalnum():
+    if not symbol or not all(ch.isalnum() or ch in "=-.^" for ch in symbol):
         return []
-    cache = _CACHE_DIR / f"YF_{symbol}_1d.json"
+    safe_name = symbol.replace("=", "_").replace("^", "_")
+    cache = _CACHE_DIR / f"YF_{safe_name}_1d.json"
     try:
         c = json.loads(cache.read_text())
         if c.get("date") == _today():

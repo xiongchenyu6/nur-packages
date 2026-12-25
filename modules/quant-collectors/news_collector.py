@@ -17,12 +17,14 @@ from __future__ import annotations
 import email.utils
 import os
 import re
+import ssl
 import sys
+import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
+import certifi
 import psycopg2
-import requests
 
 FEEDS = [
     # (source, category, url) — every entry tested working before inclusion.
@@ -52,9 +54,33 @@ FEEDS = [
     ("Al Jazeera", "global", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("DW", "global", "https://rss.dw.com/rdf/rss-en-bus"),
 ]
-_HDRS = {"User-Agent": "Mozilla/5.0 (quant news collector; +https://quant.panda.qzz.io)"}
+_BROWSER_HDRS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+}
+# SEC blocks generic browser User-Agents and requires an explicit contact identifier.
+_SEC_HDRS = {
+    "User-Agent": "StarsLabQuantCollector/1.0 (research@starslab.qzz.io)",
+    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+}
+_SSL_CTX = ssl.create_default_context(cafile=certifi.where())
 KEEP_DAYS = 14
 PER_FEED_CAP = 30
+
+
+def _headers_for(url: str) -> dict[str, str]:
+    return _SEC_HDRS if "sec.gov" in url else _BROWSER_HDRS
+
+
+def _fetch_xml(url: str) -> str:
+    req = urllib.request.Request(url, headers=_headers_for(url))
+    with urllib.request.urlopen(req, context=_SSL_CTX, timeout=15) as resp:
+        raw = resp.read()
+        charset = resp.headers.get_content_charset() or "utf-8"
+        return raw.decode(charset, errors="replace")
 
 
 def log(m: str) -> None:
@@ -135,9 +161,7 @@ def main() -> int:
     total = 0
     for source, category, url in FEEDS:
         try:
-            r = requests.get(url, timeout=15, headers=_HDRS)
-            r.raise_for_status()
-            items = parse_feed(r.text)[:PER_FEED_CAP]
+            items = parse_feed(_fetch_xml(url))[:PER_FEED_CAP]
         except Exception as e:
             log(f"{source} fetch failed: {e!r}")
             continue

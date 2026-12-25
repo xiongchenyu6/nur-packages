@@ -65,6 +65,8 @@ SERVER_FRESHNESS = [
      "SELECT max(last_ts) FROM quant.market_scan WHERE asset_class = 'equity'", 5 * 24 * 60),
     ("fresh:dca_boost_days", "定投加倍日计算(quant-signal-evaluator)",
      "SELECT max(computed_at) FROM quant.dca_boost_days", 26 * 60),
+    ("fresh:options_snapshots", "跨所期权与双币赢扫描(quant-options-collector)",
+     "SELECT max(updated_at) FROM quant.options_snapshots", 90),
     ("fresh:account_snapshots", "IB 账户快照(游戏机 quant-account-snapshot)",
      "SELECT max(ts) FROM quant.account_snapshots", 30 * 60),
 ]
@@ -260,16 +262,28 @@ EQUITY_FAIL_MARKERS = ("Client failed to initialize", "code: 10141")
 
 def equity_session(journal: str, now: datetime) -> dict:
     """Pure: judge the last ~2h of the quant-equity journal. Fails on repeated IB init
-    failures, and — during US regular hours on weekdays — when no live bar arrived for 2h
-    (the node logs one 'bar … ready=' line per bar)."""
+    failures, unready indicator state (ready=False), and — during US regular hours on
+    weekdays — when no ready bar or fresh warmup arrived for 2h."""
     lines = journal.splitlines()
     fails = sum(any(m in ln for m in EQUITY_FAIL_MARKERS) for ln in lines[-400:])
     if fails >= 3:
         return {"ib:session": (False, "美股节点 IB 会话", f"最近连接失败 {fails} 次(Gateway 可能要重新登录)")}
+    ready_states = [
+        "ready=True" in ln
+        for ln in lines
+        if ".HonestTrendEquity: bar " in ln or "] bar " in ln or ".HonestTrendEquity: warmup:" in ln
+    ]
+    if ready_states and not ready_states[-1]:
+        return {"ib:session": (False, "美股节点 IB 会话", "指标预热未就绪(ready=False)")}
     et = now.astimezone(ZoneInfo("America/New_York"))
     rth = et.weekday() < 5 and (11, 30) <= (et.hour, et.minute) <= (16, 0)  # ≥2h into the session
-    if rth and not any("] bar " in ln or ".HonestTrendEquity: bar " in ln for ln in lines):
-        return {"ib:session": (False, "美股节点 IB 会话", "交易时段内 2 小时没有收到 K 线")}
+    has_ready_activity = any(
+        ("] bar " in ln or ".HonestTrendEquity: bar " in ln or ".HonestTrendEquity: warmup:" in ln)
+        and "ready=True" in ln
+        for ln in lines
+    )
+    if rth and not has_ready_activity:
+        return {"ib:session": (False, "美股节点 IB 会话", "交易时段内 2 小时没有收到就绪 K 线")}
     return {"ib:session": (True, "美股节点 IB 会话", "ok")}
 
 
@@ -288,7 +302,7 @@ def collect(role: str, host: str, write: bool = True) -> dict:
     except Exception as e:
         results["probe:units"] = (False, "systemd 查询", repr(e))
     if role == "desk":
-        results.update(probe_ib(os.environ.get("IB_HOST", "172.22.240.97"),
+        results.update(probe_ib(os.environ.get("IB_HOST", "172.22.240.104"),
                                 int(os.environ.get("IB_PORT", "4002"))))
         try:
             results.update(probe_equity_session(now))
