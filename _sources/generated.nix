@@ -417,6 +417,14 @@
       sha256 = "sha256-2kQVTOoSgld3nIp4K5ZR/XwMaqF3zTgQ+ahnrIUJVV0=";
     };
   };
+  orca-ide-linux-x86_64 = {
+    pname = "orca-ide-linux-x86_64";
+    version = "1.4.322";
+    src = fetchurl {
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.322/orca-ide_1.4.322_amd64.deb";
+      sha256 = "sha256-ommNpawAv3C8shrv/qck4N7/w6A2tunKKqDztGIfYCg=";
+    };
+  };
   pg-ecdsa-verify = {
     pname = "pg-ecdsa-verify";
     version = "6cca981b2019192945613096eebd89f62c0c5b23";

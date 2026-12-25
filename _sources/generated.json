@@ -756,6 +756,21 @@
         },
         "version": "2.34.0"
     },
+    "orca-ide-linux-x86_64": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "orca-ide-linux-x86_64",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-ommNpawAv3C8shrv/qck4N7/w6A2tunKKqDztGIfYCg=",
+            "type": "url",
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.322/orca-ide_1.4.322_amd64.deb"
+        },
+        "version": "1.4.322"
+    },
     "pg-ecdsa-verify": {
         "cargoLock": null,
         "date": "2025-10-14",

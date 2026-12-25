@@ -431,3 +431,10 @@ fetch.url = "https://github.com/lejianwen/rustdesk-server/releases/download/v$ve
 src.github = "lejianwen/rustdesk-server"
 src.prefix = "v"
 fetch.url = "https://github.com/lejianwen/rustdesk-server/releases/download/v$ver/rustdesk-server-linux-arm64v8.zip"
+
+# Orca — AI agent IDE (stablyai/orca). Homebrew core's `orca` cask/formula is
+# plotly orca, and on macOS we use stablyai's tap instead of packaging it here.
+[orca-ide-linux-x86_64]
+src.github = "stablyai/orca"
+src.prefix = "v"
+fetch.url = "https://github.com/stablyai/orca/releases/download/v$ver/orca-ide_$ver_amd64.deb"
