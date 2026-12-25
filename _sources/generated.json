@@ -139,11 +139,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-JO0+RMfzs7jox0BBtHrWh5wswmTrE2S/Mi3PYqn04Tk=",
+            "sha256": "sha256-MmGi1R+5YUdlDJLTZqYemQIMnVUANeRrVtBTCPH0RV0=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.tar.gz"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-macOS.tar.gz"
         },
-        "version": "4.0.61"
+        "version": "4.0.62"
     },
     "cc-switch-linux-arm64": {
         "cargoLock": null,
@@ -154,11 +154,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Urmi2UK5iyDaGayp4UAj5kPbMEBzGTWUMh6HQaNgNaQ=",
+            "sha256": "sha256-wM+d//iQ0JZXpit5RMA8SgKv96mPRPPW2oI05FvXzxg=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-arm64.deb"
         },
-        "version": "4.0.61"
+        "version": "4.0.62"
     },
     "cc-switch-linux-x86_64": {
         "cargoLock": null,
@@ -169,11 +169,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-30+g1MsMhAYtU6iY95Os1lijT7mFlQw2w2U+0YgQSXg=",
+            "sha256": "sha256-aj4H3M+5+awFICaRvF9Znp8lPauOFrx+DwyvK5e1R4s=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-x86_64.deb"
         },
-        "version": "4.0.61"
+        "version": "4.0.62"
     },
     "ccxt": {
         "cargoLock": null,
@@ -529,11 +529,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-xZ0H2d5+MXnCkSnC1TNKvGggsq5lbZn2CwplPINeWNg=",
+            "sha256": "sha256-YXuUYzg8+bZuxF9cmxTEtaFZSBCDt+CBzJ44zi5eYek=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-darwin-arm64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-darwin-arm64.tar.gz"
         },
-        "version": "1.0.101"
+        "version": "1.0.102"
     },
     "larksuite-cli-linux-arm64": {
         "cargoLock": null,
@@ -544,11 +544,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-DUZGMsKrWVxFTeNvQvDYXX4vJtvFJUzYY+/6q8D8uoo=",
+            "sha256": "sha256-CaeyoNC7IrpXggPO0UuY6tu7CpK3lAgY859YUxnWTos=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-arm64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-arm64.tar.gz"
         },
-        "version": "1.0.101"
+        "version": "1.0.102"
     },
     "larksuite-cli-linux-riscv64": {
         "cargoLock": null,
@@ -559,11 +559,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-bXFol13F285snBD53E/xBNyTVQZCQ9Fj1Ra4C8svYZE=",
+            "sha256": "sha256-ZDG4aqzz5O3qgKdhd5Z6iLWK2itYmbCCXWOE/aTlS3A=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-riscv64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-riscv64.tar.gz"
         },
-        "version": "1.0.101"
+        "version": "1.0.102"
     },
     "larksuite-cli-linux-x86_64": {
         "cargoLock": null,
@@ -574,11 +574,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Ob37XikL2BBhEXtm2ZTyzfFgojE57nuy4BMBxOMlMzQ=",
+            "sha256": "sha256-TMHXtrnCRCHuak4WNBkoZA49AHJRtVQ3wAcOTVOz0oo=",
             "type": "url",
-            "url": "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-amd64.tar.gz"
+            "url": "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-amd64.tar.gz"
         },
-        "version": "1.0.101"
+        "version": "1.0.102"
     },
     "librime-lua": {
         "cargoLock": null,
@@ -765,11 +765,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ommNpawAv3C8shrv/qck4N7/w6A2tunKKqDztGIfYCg=",
+            "sha256": "sha256-6bnbND9VJd910k/CMmt+P3a30f8hfo51FCW2gbT2SWg=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.322/orca-ide_1.4.322_amd64.deb"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.323/orca-ide_1.4.323_amd64.deb"
         },
-        "version": "1.4.322"
+        "version": "1.4.323"
     },
     "pg-ecdsa-verify": {
         "cargoLock": null,

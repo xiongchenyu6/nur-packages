@@ -81,26 +81,26 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.61";
+    version = "4.0.62";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-macOS.tar.gz";
-      sha256 = "sha256-JO0+RMfzs7jox0BBtHrWh5wswmTrE2S/Mi3PYqn04Tk=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-macOS.tar.gz";
+      sha256 = "sha256-MmGi1R+5YUdlDJLTZqYemQIMnVUANeRrVtBTCPH0RV0=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.61";
+    version = "4.0.62";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-arm64.deb";
-      sha256 = "sha256-Urmi2UK5iyDaGayp4UAj5kPbMEBzGTWUMh6HQaNgNaQ=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-arm64.deb";
+      sha256 = "sha256-wM+d//iQ0JZXpit5RMA8SgKv96mPRPPW2oI05FvXzxg=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.61";
+    version = "4.0.62";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.61/CC-Switch-v4.0.61-Linux-x86_64.deb";
-      sha256 = "sha256-30+g1MsMhAYtU6iY95Os1lijT7mFlQw2w2U+0YgQSXg=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-x86_64.deb";
+      sha256 = "sha256-aj4H3M+5+awFICaRvF9Znp8lPauOFrx+DwyvK5e1R4s=";
     };
   };
   ccxt = {
@@ -288,34 +288,34 @@
   };
   larksuite-cli-darwin-arm64 = {
     pname = "larksuite-cli-darwin-arm64";
-    version = "1.0.101";
+    version = "1.0.102";
     src = fetchurl {
-      url = "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-darwin-arm64.tar.gz";
-      sha256 = "sha256-xZ0H2d5+MXnCkSnC1TNKvGggsq5lbZn2CwplPINeWNg=";
+      url = "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-darwin-arm64.tar.gz";
+      sha256 = "sha256-YXuUYzg8+bZuxF9cmxTEtaFZSBCDt+CBzJ44zi5eYek=";
     };
   };
   larksuite-cli-linux-arm64 = {
     pname = "larksuite-cli-linux-arm64";
-    version = "1.0.101";
+    version = "1.0.102";
     src = fetchurl {
-      url = "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-arm64.tar.gz";
-      sha256 = "sha256-DUZGMsKrWVxFTeNvQvDYXX4vJtvFJUzYY+/6q8D8uoo=";
+      url = "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-arm64.tar.gz";
+      sha256 = "sha256-CaeyoNC7IrpXggPO0UuY6tu7CpK3lAgY859YUxnWTos=";
     };
   };
   larksuite-cli-linux-riscv64 = {
     pname = "larksuite-cli-linux-riscv64";
-    version = "1.0.101";
+    version = "1.0.102";
     src = fetchurl {
-      url = "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-riscv64.tar.gz";
-      sha256 = "sha256-bXFol13F285snBD53E/xBNyTVQZCQ9Fj1Ra4C8svYZE=";
+      url = "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-riscv64.tar.gz";
+      sha256 = "sha256-ZDG4aqzz5O3qgKdhd5Z6iLWK2itYmbCCXWOE/aTlS3A=";
     };
   };
   larksuite-cli-linux-x86_64 = {
     pname = "larksuite-cli-linux-x86_64";
-    version = "1.0.101";
+    version = "1.0.102";
     src = fetchurl {
-      url = "https://github.com/larksuite/cli/releases/download/v1.0.101/lark-cli-1.0.101-linux-amd64.tar.gz";
-      sha256 = "sha256-Ob37XikL2BBhEXtm2ZTyzfFgojE57nuy4BMBxOMlMzQ=";
+      url = "https://github.com/larksuite/cli/releases/download/v1.0.102/lark-cli-1.0.102-linux-amd64.tar.gz";
+      sha256 = "sha256-TMHXtrnCRCHuak4WNBkoZA49AHJRtVQ3wAcOTVOz0oo=";
     };
   };
   librime-lua = {
@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.322";
+    version = "1.4.323";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.322/orca-ide_1.4.322_amd64.deb";
-      sha256 = "sha256-ommNpawAv3C8shrv/qck4N7/w6A2tunKKqDztGIfYCg=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.323/orca-ide_1.4.323_amd64.deb";
+      sha256 = "sha256-6bnbND9VJd910k/CMmt+P3a30f8hfo51FCW2gbT2SWg=";
     };
   };
   pg-ecdsa-verify = {
