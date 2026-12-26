@@ -139,11 +139,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-MmGi1R+5YUdlDJLTZqYemQIMnVUANeRrVtBTCPH0RV0=",
+            "sha256": "sha256-F9gWwPzTCwqPFzHTRKJWaPAvJFlOMTbybuhAjMtkxE8=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-macOS.tar.gz"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-macOS.tar.gz"
         },
-        "version": "4.0.62"
+        "version": "4.0.63"
     },
     "cc-switch-linux-arm64": {
         "cargoLock": null,
@@ -154,11 +154,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-wM+d//iQ0JZXpit5RMA8SgKv96mPRPPW2oI05FvXzxg=",
+            "sha256": "sha256-ii97d8xdTw2AXKvY6EkVIGcJFJPaoh0wS3EmRB05/VM=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-arm64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Linux-arm64.deb"
         },
-        "version": "4.0.62"
+        "version": "4.0.63"
     },
     "cc-switch-linux-x86_64": {
         "cargoLock": null,
@@ -169,11 +169,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-aj4H3M+5+awFICaRvF9Znp8lPauOFrx+DwyvK5e1R4s=",
+            "sha256": "sha256-xFY0DAk6WN3UVE2LRJ/ILHkmfTBrv/9bv6zZu9lao7g=",
             "type": "url",
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-x86_64.deb"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Linux-x86_64.deb"
         },
-        "version": "4.0.62"
+        "version": "4.0.63"
     },
     "ccxt": {
         "cargoLock": null,
@@ -582,7 +582,7 @@
     },
     "librime-lua": {
         "cargoLock": null,
-        "date": "2026-12-14",
+        "date": "2026-12-26",
         "extract": null,
         "name": "librime-lua",
         "passthru": null,
@@ -592,13 +592,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f",
-            "sha256": "sha256-zqfD3Ns4w9wmPI3PXbSfR/EN2Ji2yowBKRXsz3gUdGc=",
+            "rev": "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88",
+            "sha256": "sha256-8Bc2XYhFDswG8iNAqx6i8bkuPx3/Mf1kaF8SKPg7c+Y=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/hchunhui/librime-lua.git"
         },
-        "version": "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f"
+        "version": "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88"
     },
     "mathesar": {
         "cargoLock": null,

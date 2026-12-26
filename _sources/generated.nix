@@ -81,26 +81,26 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.62";
+    version = "4.0.63";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-macOS.tar.gz";
-      sha256 = "sha256-MmGi1R+5YUdlDJLTZqYemQIMnVUANeRrVtBTCPH0RV0=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-macOS.tar.gz";
+      sha256 = "sha256-F9gWwPzTCwqPFzHTRKJWaPAvJFlOMTbybuhAjMtkxE8=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.62";
+    version = "4.0.63";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-arm64.deb";
-      sha256 = "sha256-wM+d//iQ0JZXpit5RMA8SgKv96mPRPPW2oI05FvXzxg=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Linux-arm64.deb";
+      sha256 = "sha256-ii97d8xdTw2AXKvY6EkVIGcJFJPaoh0wS3EmRB05/VM=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.62";
+    version = "4.0.63";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.62/CC-Switch-v4.0.62-Linux-x86_64.deb";
-      sha256 = "sha256-aj4H3M+5+awFICaRvF9Znp8lPauOFrx+DwyvK5e1R4s=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.63/CC-Switch-v4.0.63-Linux-x86_64.deb";
+      sha256 = "sha256-xFY0DAk6WN3UVE2LRJ/ILHkmfTBrv/9bv6zZu9lao7g=";
     };
   };
   ccxt = {
@@ -320,17 +320,17 @@
   };
   librime-lua = {
     pname = "librime-lua";
-    version = "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f";
+    version = "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88";
     src = fetchgit {
       url = "https://github.com/hchunhui/librime-lua.git";
-      rev = "e4f42df4b6fe12c448926cf6d0a46fe594d92d9f";
+      rev = "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-zqfD3Ns4w9wmPI3PXbSfR/EN2Ji2yowBKRXsz3gUdGc=";
+      sha256 = "sha256-8Bc2XYhFDswG8iNAqx6i8bkuPx3/Mf1kaF8SKPg7c+Y=";
     };
-    date = "2026-12-14";
+    date = "2026-12-26";
   };
   mathesar = {
     pname = "mathesar";
