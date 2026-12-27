@@ -765,11 +765,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-6bnbND9VJd910k/CMmt+P3a30f8hfo51FCW2gbT2SWg=",
+            "sha256": "sha256-/lDjoDgcHZcB4CD8+LJYFdMW6Z8GvwnYa8davZxUAV8=",
             "type": "url",
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.323/orca-ide_1.4.323_amd64.deb"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.324/orca-ide_1.4.324_amd64.deb"
         },
-        "version": "1.4.323"
+        "version": "1.4.324"
     },
     "pg-ecdsa-verify": {
         "cargoLock": null,
