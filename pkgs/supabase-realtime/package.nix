@@ -1,7 +1,7 @@
 {
   pkgs,
   lib,
-  beamPackages,
+  beam28Packages,
   fetchurl,
   stdenv,
 }:
@@ -17,10 +17,11 @@ let
   src = sources.supabase-realtime.src;
   version = lib.removePrefix "v" sources.supabase-realtime.version;
 
-  # Upstream requires Elixir ~> 1.19 while the default beam package set still
-  # ships 1.18. mixRelease and fetchMixDeps no longer accept an `elixir`
-  # argument, so build from a package set that already has the right version.
-  beam = beamPackages.overrideScope (_: prev: { elixir = prev.elixir_1_19; });
+  # Upstream requires Elixir ~> 1.19, which supports OTP 26-28 only, while the
+  # default beam package set has moved on to OTP 29 / Elixir 1.20. Pin both.
+  # mixRelease and fetchMixDeps don't accept an `elixir` argument, so build from
+  # a package set that already has the right version.
+  beam = beam28Packages.overrideScope (_: prev: { elixir = prev.elixir_1_19; });
 
   # The lumis dependency loads a rustler_precompiled NIF, which tries to
   # download its precompiled artifact at compile time. Prefetch the tarballs
