@@ -105,10 +105,10 @@
   };
   ccxt = {
     pname = "ccxt";
-    version = "4.5.99";
+    version = "4.6.0";
     src = fetchurl {
-      url = "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.5.99-py3-none-any.whl";
-      sha256 = "sha256-1dfeFLw8o1N10tpf4Mh/QcOIEhGcESVBPqU7j+hxRIw=";
+      url = "https://files.pythonhosted.org/packages/py3/c/ccxt/ccxt-4.6.0-py3-none-any.whl";
+      sha256 = "sha256-UQdr9+SqsQ6UxuDgeiSlB/0xGYr9B1+ArSj4IDmeRY0=";
     };
   };
   codex-acp-darwin-arm64 = {
@@ -148,34 +148,34 @@
   };
   deepseek-harness-desktop-darwin-arm64 = {
     pname = "deepseek-harness-desktop-darwin-arm64";
-    version = "0.39.2";
+    version = "0.40.0";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.2/Deepseek.Harness.Desktop_0.39.2_aarch64.dmg";
-      sha256 = "sha256-cUh/39zdm5qCTtgXIrspblxONXYiMZWr4AqIAOVcN7E=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.40.0/Deepseek.Harness.Desktop_0.40.0_aarch64.dmg";
+      sha256 = "sha256-Yd7x+ul52159SNrl0f2XmF7ibkOyGw151sff7Xkk/eo=";
     };
   };
   deepseek-harness-desktop-darwin-x86_64 = {
     pname = "deepseek-harness-desktop-darwin-x86_64";
-    version = "0.39.2";
+    version = "0.40.0";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.2/Deepseek.Harness.Desktop_0.39.2_x64.dmg";
-      sha256 = "sha256-wShXIbobewCOOUD2tzLotSG0T9Nky4fj+i8LzYmBzi0=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.40.0/Deepseek.Harness.Desktop_0.40.0_x64.dmg";
+      sha256 = "sha256-HE3HstxLscD8fMFC9fUwCWQKN6ql2fFl6mu7H7VIy5w=";
     };
   };
   deepseek-harness-desktop-linux-arm64 = {
     pname = "deepseek-harness-desktop-linux-arm64";
-    version = "0.39.2";
+    version = "0.40.0";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.2/Deepseek.Harness.Desktop_0.39.2_arm64.deb";
-      sha256 = "sha256-Y2+UxrLSlRqx2hbVcdu8f3oklFpR++BBNYakKdU/ubo=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.40.0/Deepseek.Harness.Desktop_0.40.0_arm64.deb";
+      sha256 = "sha256-AxHVH3lzMp1DFPL0JxcXC0r+CyiYgE+TihJC36rSmII=";
     };
   };
   deepseek-harness-desktop-linux-x86_64 = {
     pname = "deepseek-harness-desktop-linux-x86_64";
-    version = "0.39.2";
+    version = "0.40.0";
     src = fetchurl {
-      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.39.2/Deepseek.Harness.Desktop_0.39.2_amd64.deb";
-      sha256 = "sha256-a/6xFUXpqL3Ips0Nw/6m9Q1XSKqn+B3sHptvCFPWzzc=";
+      url = "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.40.0/Deepseek.Harness.Desktop_0.40.0_amd64.deb";
+      sha256 = "sha256-39HcWhJPzGjRr36JcR4rWcSQkgEDHYMHBL3OC1osUdc=";
     };
   };
   feishu-lark-linux-arm64 = {
@@ -215,26 +215,26 @@
   };
   happier-cli-darwin-arm64 = {
     pname = "happier-cli-darwin-arm64";
-    version = "0.2.28";
+    version = "0.2.29";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-darwin-arm64.tar.gz";
-      sha256 = "sha256-tLlkW/zTphgZWFhpkjyrzMmMOTqpu64olO9ke1DT6ZA=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-darwin-arm64.tar.gz";
+      sha256 = "sha256-i4QOc4FGAuM65PGlOGnPpTBWUyoEx6dV4EiFaHT9HzM=";
     };
   };
   happier-cli-linux-arm64 = {
     pname = "happier-cli-linux-arm64";
-    version = "0.2.28";
+    version = "0.2.29";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-linux-arm64.tar.gz";
-      sha256 = "sha256-gaj53GTllTjwxHCg9VvjsvBV7gCc5hq+OcKyPZ1qGIM=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-linux-arm64.tar.gz";
+      sha256 = "sha256-LE7j1ZU2kp8YQ+71fBSldNUl0wgQHOm9ncuH+cIzIqw=";
     };
   };
   happier-cli-linux-x86_64 = {
     pname = "happier-cli-linux-x86_64";
-    version = "0.2.28";
+    version = "0.2.29";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.28/happier-v0.2.28-linux-x64.tar.gz";
-      sha256 = "sha256-KEYNBAvNd4GIcB3InCC9aHaZ6xNjdB877BWjoNuNXFI=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-linux-x64.tar.gz";
+      sha256 = "sha256-O+08NlDBGhwd35jPepVrT1HkgyI91rj1nXxX/bUYZoY=";
     };
   };
   hashtopolis-agent = {
@@ -320,17 +320,17 @@
   };
   librime-lua = {
     pname = "librime-lua";
-    version = "7c9b57634391bf147cab8e7bf83faa38c4e522e7";
+    version = "bebfd62163b108f697b8da9fff39194c5c8892a6";
     src = fetchgit {
       url = "https://github.com/hchunhui/librime-lua.git";
-      rev = "7c9b57634391bf147cab8e7bf83faa38c4e522e7";
+      rev = "bebfd62163b108f697b8da9fff39194c5c8892a6";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-OY1XCWNjmrnzGS0CdKtBHmTb5slxmLAQbkzlAb4yFOA=";
+      sha256 = "sha256-6akwPAl/GUKWwQOYWAxffyR1aoYtBteO+UOOudnHSes=";
     };
-    date = "2026-12-28";
+    date = "2026-12-29";
   };
   mathesar = {
     pname = "mathesar";
@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.326";
+    version = "1.4.327";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.326/orca-ide_1.4.326_amd64.deb";
-      sha256 = "sha256-1su/2dJFAlXtg5AzGUX1l6UEZiVy4Emyd7bAPQi1Lvo=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.327/orca-ide_1.4.327_amd64.deb";
+      sha256 = "sha256-njImxmiPkeH0HKWGkXrgQiRAafJElfsHYWS0XxYIWrk=";
     };
   };
   pg-ecdsa-verify = {
@@ -494,18 +494,18 @@
   };
   signoz-darwin-arm64 = {
     pname = "signoz-darwin-arm64";
-    version = "0.157.2";
+    version = "0.158.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.2/signoz-community_darwin_arm64.tar.gz";
-      sha256 = "sha256-QXLUpIiT0tiX9BU/HImNccP+ow+3RdmumlwQTEnx9HI=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.158.0/signoz-community_darwin_arm64.tar.gz";
+      sha256 = "sha256-g31uJr5XCJRmYZuyY2AucMeBbDfnOhWvs8eymUGWo2U=";
     };
   };
   signoz-darwin-x86_64 = {
     pname = "signoz-darwin-x86_64";
-    version = "0.157.2";
+    version = "0.158.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.2/signoz-community_darwin_amd64.tar.gz";
-      sha256 = "sha256-E24BmVcvZl7IUibmuzQuGxoQeh7VHSgfxeCxptVYcNY=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.158.0/signoz-community_darwin_amd64.tar.gz";
+      sha256 = "sha256-zblT/ep8n8lF+p7AbkZ3wI74R8AjC6/vtATVRuMqVFY=";
     };
   };
   signoz-histogram-quantile-darwin-arm64 = {
@@ -542,50 +542,50 @@
   };
   signoz-linux-arm64 = {
     pname = "signoz-linux-arm64";
-    version = "0.157.2";
+    version = "0.158.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.2/signoz-community_linux_arm64.tar.gz";
-      sha256 = "sha256-cYaGRgcgaR90vw1KWmfj1ofR+rheE5RAWPPWACvFQWQ=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.158.0/signoz-community_linux_arm64.tar.gz";
+      sha256 = "sha256-633fGccQoRpI1yRR5J5pW5oOJaWgvGV+ispM7Vg9wBE=";
     };
   };
   signoz-linux-x86_64 = {
     pname = "signoz-linux-x86_64";
-    version = "0.157.2";
+    version = "0.158.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz/releases/download/v0.157.2/signoz-community_linux_amd64.tar.gz";
-      sha256 = "sha256-Keca4P7jKm1zTqxXFJTFtbPx5eGPYmMl9c+YfyyXayo=";
+      url = "https://github.com/SigNoz/signoz/releases/download/v0.158.0/signoz-community_linux_amd64.tar.gz";
+      sha256 = "sha256-q6c62c1cs6g9OBbKkZ4svz8O7oJ7ATrws4RKy4Hw5G8=";
     };
   };
   signoz-mcp-server-darwin-arm64 = {
     pname = "signoz-mcp-server-darwin-arm64";
-    version = "1.3.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.3.0/signoz-mcp-server_darwin_arm64.tar.gz";
-      sha256 = "sha256-tEK2wvtglaS9KnkT7ya7mur8+WOvFCUYnvCSM8iFD94=";
+      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.4.0/signoz-mcp-server_darwin_arm64.tar.gz";
+      sha256 = "sha256-abD87q8j3FBM0g1fQYY5ZuY35p60t6jNS4S9go641PY=";
     };
   };
   signoz-mcp-server-darwin-x86_64 = {
     pname = "signoz-mcp-server-darwin-x86_64";
-    version = "1.3.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.3.0/signoz-mcp-server_darwin_amd64.tar.gz";
-      sha256 = "sha256-9znQF+6YnU+cWH17PorcjFdmmFXcQffZ4oU347OHuCo=";
+      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.4.0/signoz-mcp-server_darwin_amd64.tar.gz";
+      sha256 = "sha256-RiGwzOIYYgXBR5ITmMPnwv8fHEMxrp7Nrg7JHFlfJUs=";
     };
   };
   signoz-mcp-server-linux-arm64 = {
     pname = "signoz-mcp-server-linux-arm64";
-    version = "1.3.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.3.0/signoz-mcp-server_linux_arm64.tar.gz";
-      sha256 = "sha256-7UAjtSPHKyMzpI7g5SuIqAW5dnz+qz4pMSgSrBtWhy8=";
+      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.4.0/signoz-mcp-server_linux_arm64.tar.gz";
+      sha256 = "sha256-pCtjkEv1lQPF7oBC/eOUB5Lcxc/v/07YYG9LtpI2E/s=";
     };
   };
   signoz-mcp-server-linux-x86_64 = {
     pname = "signoz-mcp-server-linux-x86_64";
-    version = "1.3.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.3.0/signoz-mcp-server_linux_amd64.tar.gz";
-      sha256 = "sha256-h2rA6kSW7PEyVBS0BzgSPdfDkGMIZn7765+YpC41z2g=";
+      url = "https://github.com/SigNoz/signoz-mcp-server/releases/download/v1.4.0/signoz-mcp-server_linux_amd64.tar.gz";
+      sha256 = "sha256-huZnPVPQ8FUQtHt6Uzwr5X1UjRoiN53y4H19/o6Feqc=";
     };
   };
   signoz-otel-collector-darwin-arm64 = {
@@ -630,13 +630,13 @@
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.196.3";
+    version = "v2.196.5";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.196.3";
+      rev = "v2.196.5";
       fetchSubmodules = false;
-      sha256 = "sha256-+E/KvW8bo1FirsRYXysQPHpScbbdSPjRavUe7RS6Gr8=";
+      sha256 = "sha256-TItsTMikWxSouVFSwDjnKM3L3BctFQ49gGAnAQ5KYmw=";
     };
   };
   unity-cli-darwin-arm64 = {
