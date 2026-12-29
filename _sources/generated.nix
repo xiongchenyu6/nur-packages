@@ -81,26 +81,26 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.64";
+    version = "4.0.65";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-macOS.tar.gz";
-      sha256 = "sha256-UJNPb0YsoezE4u1NVw2wSDvIS+POMSDZlkYbZwZ6gu8=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.tar.gz";
+      sha256 = "sha256-jSV3nuWJP8EM4xA2qpa/3aAeGDk8ksP6fKYtIaEE3m0=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.64";
+    version = "4.0.65";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Linux-arm64.deb";
-      sha256 = "sha256-ZzwHUwQu/gIHTF4yvzpHsdgGDsBlywSZOzXj1ovO12g=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.deb";
+      sha256 = "sha256-aj9kBwLpm7karr9aZJAf9UheEvj+X/08jcLYiP65o9s=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.64";
+    version = "4.0.65";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.64/CC-Switch-v4.0.64-Linux-x86_64.deb";
-      sha256 = "sha256-qHNjr7UmiS2IPWqFLhXYLIfGkvBLxX0PsN/3/9k/mhM=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.deb";
+      sha256 = "sha256-w3jp2dN5ZKq0UEXsoQjSzfdslX/b53DNZ35J5uY+6sA=";
     };
   };
   ccxt = {
@@ -320,17 +320,17 @@
   };
   librime-lua = {
     pname = "librime-lua";
-    version = "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88";
+    version = "7c9b57634391bf147cab8e7bf83faa38c4e522e7";
     src = fetchgit {
       url = "https://github.com/hchunhui/librime-lua.git";
-      rev = "6e3b5e22b4629d5df0a1b2707c631e8c760f9b88";
+      rev = "7c9b57634391bf147cab8e7bf83faa38c4e522e7";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-8Bc2XYhFDswG8iNAqx6i8bkuPx3/Mf1kaF8SKPg7c+Y=";
+      sha256 = "sha256-OY1XCWNjmrnzGS0CdKtBHmTb5slxmLAQbkzlAb4yFOA=";
     };
-    date = "2026-12-26";
+    date = "2026-12-28";
   };
   mathesar = {
     pname = "mathesar";
@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.324";
+    version = "1.4.326";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.324/orca-ide_1.4.324_amd64.deb";
-      sha256 = "sha256-/lDjoDgcHZcB4CD8+LJYFdMW6Z8GvwnYa8davZxUAV8=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.326/orca-ide_1.4.326_amd64.deb";
+      sha256 = "sha256-1su/2dJFAlXtg5AzGUX1l6UEZiVy4Emyd7bAPQi1Lvo=";
     };
   };
   pg-ecdsa-verify = {
@@ -630,13 +630,13 @@
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.196.0";
+    version = "v2.196.3";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.196.0";
+      rev = "v2.196.3";
       fetchSubmodules = false;
-      sha256 = "sha256-0BBW4Wjr9WVkoGv2ciJfbR0ULQsjrLLa3AWxcKfDY0Y=";
+      sha256 = "sha256-+E/KvW8bo1FirsRYXysQPHpScbbdSPjRavUe7RS6Gr8=";
     };
   };
   unity-cli-darwin-arm64 = {
