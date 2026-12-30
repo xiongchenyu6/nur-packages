@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.327";
+    version = "1.4.328";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.327/orca-ide_1.4.327_amd64.deb";
-      sha256 = "sha256-njImxmiPkeH0HKWGkXrgQiRAafJElfsHYWS0XxYIWrk=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.328/orca-ide_1.4.328_amd64.deb";
+      sha256 = "sha256-tRyTP8XPOQqcCb9g9sczMYjpsBWEo9q1nr6UDpWL6v0=";
     };
   };
   pg-ecdsa-verify = {
@@ -630,13 +630,13 @@
   };
   supabase-realtime = {
     pname = "supabase-realtime";
-    version = "v2.196.5";
+    version = "v2.198.0";
     src = fetchFromGitHub {
       owner = "supabase";
       repo = "realtime";
-      rev = "v2.196.5";
+      rev = "v2.198.0";
       fetchSubmodules = false;
-      sha256 = "sha256-TItsTMikWxSouVFSwDjnKM3L3BctFQ49gGAnAQ5KYmw=";
+      sha256 = "sha256-cibgX+z1vivxF7W5t/WpHHcztSrvqkGEirhX8RoplPA=";
     };
   };
   unity-cli-darwin-arm64 = {
