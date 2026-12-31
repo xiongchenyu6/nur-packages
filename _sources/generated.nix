@@ -19,26 +19,26 @@
   };
   camber-darwin-arm64 = {
     pname = "camber-darwin-arm64";
-    version = "1.0.49";
+    version = "1.0.50";
     src = fetchurl {
-      url = "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Darwin_arm64.tar.gz";
-      sha256 = "sha256-NjPpEVPLmIDzjaZSpxHpOMsxcfPQu69oIp2tnBvFeCY=";
+      url = "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Darwin_arm64.tar.gz";
+      sha256 = "sha256-UkgCCn1k7HVPTpZCleGfZuA22DYi1fqNafAb9/DtnNg=";
     };
   };
   camber-linux-arm64 = {
     pname = "camber-linux-arm64";
-    version = "1.0.49";
+    version = "1.0.50";
     src = fetchurl {
-      url = "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Linux_arm64.tar.gz";
-      sha256 = "sha256-jt5N7m87uqZyY6tGKokbXhNlzCWZRSMf5ytrNUY0te0=";
+      url = "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Linux_arm64.tar.gz";
+      sha256 = "sha256-I7m2BV9F0TCfkvpMZ103Dq+BiQgCYglH4gwdY9tqm7k=";
     };
   };
   camber-linux-x86_64 = {
     pname = "camber-linux-x86_64";
-    version = "1.0.49";
+    version = "1.0.50";
     src = fetchurl {
-      url = "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Linux_x86_64.tar.gz";
-      sha256 = "sha256-6iyYqiyNKGjRD7fSSFnWSubXo7wzImJCML77q7VYw00=";
+      url = "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Linux_x86_64.tar.gz";
+      sha256 = "sha256-5YUOuv3+Ga7oZlu3K0KE/h88y04mUeMF1BGAhZhV2rY=";
     };
   };
   casdoor-darwin-arm64 = {

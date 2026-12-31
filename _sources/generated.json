@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-NjPpEVPLmIDzjaZSpxHpOMsxcfPQu69oIp2tnBvFeCY=",
+            "sha256": "sha256-UkgCCn1k7HVPTpZCleGfZuA22DYi1fqNafAb9/DtnNg=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Darwin_arm64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Darwin_arm64.tar.gz"
         },
-        "version": "1.0.49"
+        "version": "1.0.50"
     },
     "camber-linux-arm64": {
         "cargoLock": null,
@@ -44,11 +44,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-jt5N7m87uqZyY6tGKokbXhNlzCWZRSMf5ytrNUY0te0=",
+            "sha256": "sha256-I7m2BV9F0TCfkvpMZ103Dq+BiQgCYglH4gwdY9tqm7k=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Linux_arm64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Linux_arm64.tar.gz"
         },
-        "version": "1.0.49"
+        "version": "1.0.50"
     },
     "camber-linux-x86_64": {
         "cargoLock": null,
@@ -59,11 +59,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-6iyYqiyNKGjRD7fSSFnWSubXo7wzImJCML77q7VYw00=",
+            "sha256": "sha256-5YUOuv3+Ga7oZlu3K0KE/h88y04mUeMF1BGAhZhV2rY=",
             "type": "url",
-            "url": "https://cli.cambercloud.com/releases/1.0.49/cambercli_1.0.49_Linux_x86_64.tar.gz"
+            "url": "https://cli.cambercloud.com/releases/1.0.50/cambercli_1.0.50_Linux_x86_64.tar.gz"
         },
-        "version": "1.0.49"
+        "version": "1.0.50"
     },
     "casdoor-darwin-arm64": {
         "cargoLock": null,
