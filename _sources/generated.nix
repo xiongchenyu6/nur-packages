@@ -81,26 +81,26 @@
   };
   cc-switch-darwin-arm64 = {
     pname = "cc-switch-darwin-arm64";
-    version = "4.0.66";
+    version = "4.0.67";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-macOS.tar.gz";
-      sha256 = "sha256-hvIpyHCE1bXqN0uEIYxMGn3acEe/Zji9l+tab2ECyxA=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-macOS.tar.gz";
+      sha256 = "sha256-0eKaPw72wfcy4JZuRTC8O+y5rCSk6iRAFz06QxTgdLw=";
     };
   };
   cc-switch-linux-arm64 = {
     pname = "cc-switch-linux-arm64";
-    version = "4.0.66";
+    version = "4.0.67";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Linux-arm64.deb";
-      sha256 = "sha256-ZiZNbCCjJCqbGjXej2CwmCpsseZ8q93sC5mCcg19P70=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-arm64.deb";
+      sha256 = "sha256-2CIyExK1GTy57hE6UKmoTicCBksi4I7OMrXx4DNcNb4=";
     };
   };
   cc-switch-linux-x86_64 = {
     pname = "cc-switch-linux-x86_64";
-    version = "4.0.66";
+    version = "4.0.67";
     src = fetchurl {
-      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.66/CC-Switch-v4.0.66-Linux-x86_64.deb";
-      sha256 = "sha256-ipESPKdo0HoQDoJY/HK4zzI8QVx6xlCoQK/3fSoVL5o=";
+      url = "https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Linux-x86_64.deb";
+      sha256 = "sha256-/A7iMLaxZ3znQguLCFJBbvgSNrtnFa6R2wsIgYJ8zMY=";
     };
   };
   ccxt = {
@@ -375,26 +375,26 @@
   };
   new-api-darwin-arm64 = {
     pname = "new-api-darwin-arm64";
-    version = "1.0.0-rc.53";
+    version = "1.0.0";
     src = fetchurl {
-      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-macos-v1.0.0-rc.53";
-      sha256 = "sha256-g/Ib3M6/JXTqabOJbu7BmUM/9ZMOTkm2xrLkVPrV890=";
+      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-macos-v1.0.0";
+      sha256 = "sha256-jCjzPQFLf4VQMss76wLVFkIhf7GBsTiSUtjeWZvQf5A=";
     };
   };
   new-api-linux-arm64 = {
     pname = "new-api-linux-arm64";
-    version = "1.0.0-rc.53";
+    version = "1.0.0";
     src = fetchurl {
-      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-arm64-v1.0.0-rc.53";
-      sha256 = "sha256-wg5p/AWAnb4I0PMm7V9SgpHnVevEb/3ddcKrTjg/aTA=";
+      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-arm64-v1.0.0";
+      sha256 = "sha256-ZnE0i9gtZQ9uigx6wzaqRCEJ5Z9RaxnVUYTVEuSEYd4=";
     };
   };
   new-api-linux-x86_64 = {
     pname = "new-api-linux-x86_64";
-    version = "1.0.0-rc.53";
+    version = "1.0.0";
     src = fetchurl {
-      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53";
-      sha256 = "sha256-1E9LiSIMn0I2Oqdj3Ahfo4Gw/VmTirBIi+bHp21TTRU=";
+      url = "https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-v1.0.0";
+      sha256 = "sha256-9ghXSgaNluMmWQDJMu/ApEcMe2W6LYhDGnBobMtJy0w=";
     };
   };
   nvkvm-pv = {
@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.328";
+    version = "1.4.329";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.328/orca-ide_1.4.328_amd64.deb";
-      sha256 = "sha256-tRyTP8XPOQqcCb9g9sczMYjpsBWEo9q1nr6UDpWL6v0=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.329/orca-ide_1.4.329_amd64.deb";
+      sha256 = "sha256-ylouROI3h+pHm4EBmUKhbCtBYSgCyfY/zws48pyAfTo=";
     };
   };
   pg-ecdsa-verify = {
