@@ -43,26 +43,26 @@
   };
   casdoor-darwin-arm64 = {
     pname = "casdoor-darwin-arm64";
-    version = "4.38.0";
+    version = "4.39.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Darwin_arm64.tar.gz";
-      sha256 = "sha256-iSk3Hgzfeb90IbX/mN94LlBh52B0zLf2+rslVk2fuY0=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.39.0/casdoor_Darwin_arm64.tar.gz";
+      sha256 = "sha256-ihPrtHbt96vumXyZ3VDnDt87+gNYuX3sAK/2cN0Dp4s=";
     };
   };
   casdoor-linux-arm64 = {
     pname = "casdoor-linux-arm64";
-    version = "4.38.0";
+    version = "4.39.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Linux_arm64.tar.gz";
-      sha256 = "sha256-nBUIXf32dHQrwPwsRuFRUY35EttaTsBrsLSHDSAcK6I=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.39.0/casdoor_Linux_arm64.tar.gz";
+      sha256 = "sha256-8Ra6GbgPBo6cnYZQ5rXkFEhc5r38H2vD72c62ee+Nhc=";
     };
   };
   casdoor-linux-x86_64 = {
     pname = "casdoor-linux-x86_64";
-    version = "4.38.0";
+    version = "4.39.0";
     src = fetchurl {
-      url = "https://github.com/casdoor/casdoor/releases/download/v4.38.0/casdoor_Linux_x86_64.tar.gz";
-      sha256 = "sha256-U3OJeFTBMI4oaV+Ah+i0zw6pMcuzGTyAGSrAtskx37I=";
+      url = "https://github.com/casdoor/casdoor/releases/download/v4.39.0/casdoor_Linux_x86_64.tar.gz";
+      sha256 = "sha256-yhBX5rXW/m+ApdKXXoAYhCmeLN3ViI61ru0cbnp5sp8=";
     };
   };
   casdoor-static = {
