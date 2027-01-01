@@ -320,17 +320,17 @@
   };
   librime-lua = {
     pname = "librime-lua";
-    version = "bebfd62163b108f697b8da9fff39194c5c8892a6";
+    version = "1e4707c3eeddfbdc199b75f548bb494c477dd155";
     src = fetchgit {
       url = "https://github.com/hchunhui/librime-lua.git";
-      rev = "bebfd62163b108f697b8da9fff39194c5c8892a6";
+      rev = "1e4707c3eeddfbdc199b75f548bb494c477dd155";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-6akwPAl/GUKWwQOYWAxffyR1aoYtBteO+UOOudnHSes=";
+      sha256 = "sha256-yDDO4F9Y5F34GNoouPO+Ym9KGQiGrtPm0RTuUxa2LJM=";
     };
-    date = "2026-12-29";
+    date = "2027-01-01";
   };
   mathesar = {
     pname = "mathesar";

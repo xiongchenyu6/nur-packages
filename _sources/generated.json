@@ -582,7 +582,7 @@
     },
     "librime-lua": {
         "cargoLock": null,
-        "date": "2026-12-29",
+        "date": "2027-01-01",
         "extract": null,
         "name": "librime-lua",
         "passthru": null,
@@ -592,13 +592,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "bebfd62163b108f697b8da9fff39194c5c8892a6",
-            "sha256": "sha256-6akwPAl/GUKWwQOYWAxffyR1aoYtBteO+UOOudnHSes=",
+            "rev": "1e4707c3eeddfbdc199b75f548bb494c477dd155",
+            "sha256": "sha256-yDDO4F9Y5F34GNoouPO+Ym9KGQiGrtPm0RTuUxa2LJM=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/hchunhui/librime-lua.git"
         },
-        "version": "bebfd62163b108f697b8da9fff39194c5c8892a6"
+        "version": "1e4707c3eeddfbdc199b75f548bb494c477dd155"
     },
     "mathesar": {
         "cargoLock": null,
