@@ -215,26 +215,26 @@
   };
   happier-cli-darwin-arm64 = {
     pname = "happier-cli-darwin-arm64";
-    version = "0.2.29";
+    version = "0.2.30";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-darwin-arm64.tar.gz";
-      sha256 = "sha256-i4QOc4FGAuM65PGlOGnPpTBWUyoEx6dV4EiFaHT9HzM=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.30/happier-v0.2.30-darwin-arm64.tar.gz";
+      sha256 = "sha256-ycFxibmw36/BXrKGR0WmfDrWSRLH/j2eXzwB53HEXr4=";
     };
   };
   happier-cli-linux-arm64 = {
     pname = "happier-cli-linux-arm64";
-    version = "0.2.29";
+    version = "0.2.30";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-linux-arm64.tar.gz";
-      sha256 = "sha256-LE7j1ZU2kp8YQ+71fBSldNUl0wgQHOm9ncuH+cIzIqw=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.30/happier-v0.2.30-linux-arm64.tar.gz";
+      sha256 = "sha256-sxgqlaxK1s+8QVLNPWHtlC3rmshLfn27yUi0VML3BCU=";
     };
   };
   happier-cli-linux-x86_64 = {
     pname = "happier-cli-linux-x86_64";
-    version = "0.2.29";
+    version = "0.2.30";
     src = fetchurl {
-      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.29/happier-v0.2.29-linux-x64.tar.gz";
-      sha256 = "sha256-O+08NlDBGhwd35jPepVrT1HkgyI91rj1nXxX/bUYZoY=";
+      url = "https://github.com/happier-dev/happier/releases/download/cli-v0.2.30/happier-v0.2.30-linux-x64.tar.gz";
+      sha256 = "sha256-SEjWE8zGdOLtYtYk60TGRnI1BsZLdsD3IljB3HEr7GI=";
     };
   };
   hashtopolis-agent = {
@@ -419,10 +419,10 @@
   };
   orca-ide-linux-x86_64 = {
     pname = "orca-ide-linux-x86_64";
-    version = "1.4.329";
+    version = "1.4.330";
     src = fetchurl {
-      url = "https://github.com/stablyai/orca/releases/download/v1.4.329/orca-ide_1.4.329_amd64.deb";
-      sha256 = "sha256-ylouROI3h+pHm4EBmUKhbCtBYSgCyfY/zws48pyAfTo=";
+      url = "https://github.com/stablyai/orca/releases/download/v1.4.330/orca-ide_1.4.330_amd64.deb";
+      sha256 = "sha256-0OEMOP4gC5Hk8fpEUqqEbVJDIQa6xmiAoVDCT9H8UEU=";
     };
   };
   pg-ecdsa-verify = {
